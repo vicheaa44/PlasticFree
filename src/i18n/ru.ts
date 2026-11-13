@@ -13,6 +13,8 @@ export const ru: Translation = {
     ocean: 'Океан',
     challenge: 'Челлендж на 30 дней',
     map: 'Карта',
+    routes: 'Маршруты',
+    research: 'Исследование',
     about: 'О проекте',
     menu: 'Меню',
     close: 'Закрыть',

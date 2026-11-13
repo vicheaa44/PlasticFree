@@ -16,6 +16,8 @@ import { SolutionPage } from './pages/SolutionPage'
 import { SwapPage } from './pages/SwapPage'
 
 const MapPage = lazy(() => import('./pages/MapPage').then((module) => ({ default: module.MapPage })))
+const ResearchPage = lazy(() => import('./pages/ResearchPage').then((module) => ({ default: module.ResearchPage })))
+const RoutesPage = lazy(() => import('./pages/RoutesPage').then((module) => ({ default: module.RoutesPage })))
 
 /** Every page opens at its top, so a route change starts there. */
 function ScrollToTop() {
@@ -47,6 +49,22 @@ function AppShell() {
               element={
                 <Suspense fallback={<div className="h-screen" />}>
                   <MapPage />
+                </Suspense>
+              }
+            />
+            <Route
+              path="/routes"
+              element={
+                <Suspense fallback={<div className="h-screen" />}>
+                  <RoutesPage />
+                </Suspense>
+              }
+            />
+            <Route
+              path="/research"
+              element={
+                <Suspense fallback={<div className="h-screen" />}>
+                  <ResearchPage />
                 </Suspense>
               }
             />

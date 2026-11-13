@@ -61,8 +61,12 @@ function SidebarBody({ onNavigate }: { onNavigate?: () => void }) {
     { to: '/ocean', label: t.nav.ocean, index: '03' },
     { to: '/challenge', label: t.nav.challenge, index: '04' },
     { to: '/map', label: t.nav.map, index: '05' },
+    { to: '/routes', label: t.nav.routes, index: '06' },
   ]
-  const other: NavItem[] = [{ to: '/about', label: t.nav.about }]
+  const other: NavItem[] = [
+    { to: '/research', label: t.nav.research },
+    { to: '/about', label: t.nav.about },
+  ]
 
   return (
     <div className="flex h-full flex-col">

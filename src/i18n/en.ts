@@ -11,6 +11,8 @@ export const en = {
     ocean: 'Ocean',
     challenge: '30-day challenge',
     map: 'Map',
+    routes: 'Routes',
+    research: 'Research',
     about: 'About',
     menu: 'Menu',
     close: 'Close',

@@ -1,4 +1,4 @@
-import type { Answers } from './footprint'
+import type { Answers } from './footprint.ts'
 
 export interface SwapItem {
   id: string

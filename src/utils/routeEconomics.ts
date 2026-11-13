@@ -9,8 +9,8 @@
  * The distances and times are measured by research/benchmark.ts. Prices, wages and the truck's fuel use are
  * assumptions or published ranges, listed next to each constant.
  */
-import { calcFootprint, TYPICAL_ANSWERS } from './footprint'
-import { defaultPerYear, findSwap, swapMoney, swapSavingKg } from './swaps'
+import { calcFootprint, TYPICAL_ANSWERS } from './footprint.ts'
+import { defaultPerYear, findSwap, swapMoney, swapSavingKg } from './swaps.ts'
 
 /** Euro to Moldovan leu: BNM official rate, pages for 5–6 Nov 2026 showed 20.1773 and 20.1089; rounded. */
 export const MDL_PER_EUR = 20.1

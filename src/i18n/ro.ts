@@ -13,6 +13,8 @@ export const ro: Translation = {
     ocean: 'Oceanul',
     challenge: 'Provocarea de 30 de zile',
     map: 'Harta',
+    routes: 'Rute',
+    research: 'Cercetare',
     about: 'Despre proiect',
     menu: 'Meniu',
     close: 'Închide',
