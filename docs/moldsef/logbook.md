@@ -6,7 +6,7 @@
 
 ## Team and roles
 
-The README lists a **solo entry** (one student). The supervisor's evaluation says the Advanced Track expects two roles (Role A: Tech / AI, Role B: Research / Economics). **Status: not yet confirmed with the supervisor.** Until it is, the student carries both:
+The README lists a **solo entry** (one student). The supervisor's evaluation says the Advanced Track expects two roles (Role A: Tech / AI, Role B: Research / Economics). **Status: the supervisor said a solo entry is fine** (the student's word, relayed by the classmate helping them, 2026-11-13). The student therefore carries both:
 
 | Role | Deliverables | Where |
 |---|---|---|
@@ -103,5 +103,5 @@ Trigger: the supervisor's evaluation of Submission #1 (score 58%, 6/10) asked fo
 ## D. Items the student must do
 
 - Fill in each *Student check* box only after really doing the item.
-- Ask the supervisor about the team roles and about the hypotheses (P1), and update the README, this logbook and Q&A answer 17 in `docs/PITCH.md`.
+- The supervisor said the solo entry is fine (the student's word, 2026-11-13); keep the roles table and Q&A answer 17 in `docs/PITCH.md` as written, and be able to say what each role delivered. **Still open:** show the hypotheses to the supervisor at the weekly standup (P1).
 - Be ready to explain, without AI, every solver (`nearestNeighbour`, `savings`, `localSearch`, `genetic`), `seededRandom` (mulberry32) and the bootstrap; `docs/DEFENCE_NOTES.md` is the start, not a substitute for reading the code.

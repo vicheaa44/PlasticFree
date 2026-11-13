@@ -126,10 +126,10 @@ describe('the logbook', () => {
     for (const n of [6, 7, 8, 9, 10, 11]) expect(log).toContain(`### Entry ${n} —`)
   })
 
-  it('does not tick any student-check box and says the team roles are not confirmed', () => {
+  it('does not tick any student-check box and records that the supervisor accepted a solo entry', () => {
     expect(log).not.toContain('☑')
     expect(log).not.toContain('✅')
-    expect(log).toContain('not yet confirmed with the supervisor')
+    expect(log).toContain('the supervisor said a solo entry is fine')
   })
 
   it('quotes real commit hashes', () => {

@@ -103,7 +103,7 @@ Available in **English, Romanian and Russian**.
 
 Team size: 1 student (solo entry), within the category's 1–2 student limit.
 
-**Roles.** The supervisor's evaluation says the Advanced Track expects two roles. **Status: not yet confirmed with the supervisor** whether a solo entry is allowed. Until then the student carries both: **Role A, tech and algorithms** (`src/`, solvers, tests, deployment) and **Role B, research and economics** (`research/`, `docs/`). If a teammate joins, their name goes against the role they take here and in the [logbook](docs/moldsef/logbook.md).
+**Roles.** The supervisor's evaluation says the Advanced Track expects two roles. **Status: the supervisor said a solo entry is fine** (the student's word, recorded on 13 November 2026). The student therefore carries both: **Role A, tech and algorithms** (`src/`, solvers, tests, deployment) and **Role B, research and economics** (`research/`, `docs/`). If a teammate joins, their name goes against the role they take here and in the [logbook](docs/moldsef/logbook.md).
 
 ---
 
