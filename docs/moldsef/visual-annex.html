@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PlasticFree — visual annex</title>
+<style>
+  @page { size: A4; margin: 1.3cm 1.6cm; }
+  html, body { margin: 0; padding: 0; }
+  body { font-family: "Times New Roman", Times, serif; font-size: 12pt; line-height: 1.12; color: #000; }
+  h1 { font-size: 13pt; margin: 0 0 2pt; text-align: center; }
+  h2 { font-size: 12pt; margin: 5pt 0 1pt; }
+  p { margin: 0 0 1pt; }
+  svg { width: 100%; height: auto; display: block; font-family: "Times New Roman", Times, serif; }
+  .row { display: flex; gap: 12pt; align-items: flex-start; }
+  .row > div { flex: 1; min-width: 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 10.5pt; }
+  th, td { border: 0.5pt solid #000; padding: 0 3pt; text-align: center; }
+  td.l, th.l { text-align: left; }
+  .note { font-size: 9.5pt; }
+</style>
+</head>
+<body>
+<h1>PlasticFree — visual annex</h1>
+
+<h2>Figure 1. System architecture and how the experiment is built</h2>
+<svg viewBox="0 0 700 118" font-size="11">
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#333"/></marker></defs>
+  <g stroke="#333" fill="#eef2f5">
+    <rect x="4" y="6" width="130" height="40" rx="4"/><rect x="176" y="6" width="130" height="40" rx="4"/><rect x="348" y="6" width="150" height="40" rx="4"/><rect x="540" y="6" width="150" height="40" rx="4"/>
+    <rect x="176" y="72" width="130" height="40" rx="4" fill="#f4efe4"/><rect x="348" y="72" width="150" height="40" rx="4" fill="#f4efe4"/><rect x="540" y="72" width="150" height="40" rx="4" fill="#f4efe4"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="69" y="22">OpenStreetMap</text><text x="69" y="37" font-size="9.5">Overpass: 396 container sites</text>
+    <text x="241" y="22">OSRM road matrix</text><text x="241" y="37" font-size="9.5">distances and times</text>
+    <text x="423" y="22">4 solvers (TypeScript)</text><text x="423" y="37" font-size="9.5">NN · CW · 2-opt · GA</text>
+    <text x="615" y="22">benchmark.json</text><text x="615" y="37" font-size="9.5">120 instances, bootstrap</text>
+    <text x="241" y="88">Route planner page</text><text x="241" y="103" font-size="9.5">in the browser, Leaflet map</text>
+    <text x="423" y="88">Research page</text><text x="423" y="103" font-size="9.5">EN / RO / RU, cost model</text>
+    <text x="615" y="88">Documents</text><text x="615" y="103" font-size="9.5">abstract, annex, poster</text>
+  </g>
+  <g stroke="#333" stroke-width="1.3" marker-end="url(#a)" fill="none">
+    <line x1="134" y1="26" x2="174" y2="26"/><line x1="306" y1="26" x2="346" y2="26"/><line x1="498" y1="26" x2="538" y2="26"/>
+    <line x1="423" y1="46" x2="306" y2="76"/><line x1="615" y1="46" x2="498" y2="76"/><line x1="615" y1="46" x2="615" y2="70"/>
+  </g>
+</svg>
+<p class="note">The same solver code runs in the route planner page and in the benchmark. Every number in the documents is produced from benchmark.json.</p>
+
+<div class="row">
+  <div>
+    <h2>Figure 2. Distance per day, 120 instances</h2>
+    <svg viewBox="0 0 310 122"><text x="0" y="23" font-size="11">Greedy nearest-neighbour</text><rect x="130" y="10" width="120.0" height="18" fill="#9a9a9a"/><text x="254.0" y="23" font-size="11">305.5 km</text><text x="0" y="51" font-size="11">Clarke–Wright savings</text><rect x="130" y="38" width="94.2" height="18" fill="#1d3f5c"/><text x="228.2" y="51" font-size="11">239.9 km</text><text x="0" y="79" font-size="11">2-opt local search</text><rect x="130" y="66" width="104.8" height="18" fill="#c4a46a"/><text x="238.8" y="79" font-size="11">266.8 km</text><text x="0" y="107" font-size="11">Genetic algorithm</text><rect x="130" y="94" width="97.8" height="18" fill="#7a5a3a"/><text x="231.8" y="107" font-size="11">249.1 km</text></svg>
+  </div>
+  <div>
+    <h2>Figure 3. Computing time against distance</h2>
+    <svg viewBox="0 0 310 142"><line x1="30" y1="120" x2="290" y2="120" stroke="#000" stroke-width="0.8"/><line x1="30" y1="14" x2="30" y2="120" stroke="#000" stroke-width="0.8"/><text x="160" y="136" font-size="9.5" text-anchor="middle">mean distance per day, km</text><text x="6" y="70" font-size="9.5" transform="rotate(-90 6 70)" text-anchor="middle">computing time (log)</text><circle cx="206.6" cy="119.4" r="5" fill="#9a9a9a"/><text x="198.6" y="111.4" font-size="9.5" text-anchor="end">NN (0.0 ms)</text><circle cx="53.4" cy="106.9" r="5" fill="#1d3f5c"/><text x="61.4" y="109.9" font-size="9.5" text-anchor="start">CW (1.7 ms)</text><circle cx="116.1" cy="110.9" r="5" fill="#c4a46a"/><text x="124.1" y="113.9" font-size="9.5" text-anchor="start">LS (1.0 ms)</text><circle cx="74.8" cy="29.4" r="5" fill="#7a5a3a"/><text x="82.8" y="32.4" font-size="9.5" text-anchor="start">GA (980 ms)</text></svg>
+  </div>
+</div>
+<p class="note">All three hypotheses are supported (H1 12.7%, H2 18.5%, H3 6.6%). The classical Clarke–Wright method is shorter than the genetic algorithm and about 577 times faster.</p>
+
+<div class="row">
+  <div>
+    <h2>Figure 4. Saving against greedy, by size</h2>
+    <svg viewBox="0 0 310 174"><text x="0" y="26" font-size="10.5">50 containers</text><rect x="70" y="6" width="98.7" height="11" fill="#c4a46a"/><text x="172.7" y="15" font-size="9">15.6%</text><rect x="70" y="20" width="145.4" height="11" fill="#7a5a3a"/><text x="219.4" y="29" font-size="9">23.0%</text><rect x="70" y="34" width="144.1" height="11" fill="#1d3f5c"/><text x="218.1" y="43" font-size="9">22.8%</text><text x="0" y="76" font-size="10.5">100 containers</text><rect x="70" y="56" width="75.3" height="11" fill="#c4a46a"/><text x="149.3" y="65" font-size="9">11.9%</text><rect x="70" y="70" width="116.5" height="11" fill="#7a5a3a"/><text x="190.5" y="79" font-size="9">18.4%</text><rect x="70" y="84" width="130.0" height="11" fill="#1d3f5c"/><text x="204.0" y="93" font-size="9">20.5%</text><text x="0" y="126" font-size="10.5">150 containers</text><rect x="70" y="106" width="75.3" height="11" fill="#c4a46a"/><text x="149.3" y="115" font-size="9">11.9%</text><rect x="70" y="120" width="103.8" height="11" fill="#7a5a3a"/><text x="177.8" y="129" font-size="9">16.4%</text><rect x="70" y="134" width="136.5" height="11" fill="#1d3f5c"/><text x="210.5" y="143" font-size="9">21.6%</text><rect x="30" y="156" width="9" height="9" fill="#c4a46a"/><text x="43" y="165" font-size="9.5">2-opt</text><rect x="120" y="156" width="9" height="9" fill="#7a5a3a"/><text x="133" y="165" font-size="9.5">Genetic</text><rect x="210" y="156" width="9" height="9" fill="#1d3f5c"/><text x="223" y="165" font-size="9.5">Clarke–Wright</text></svg>
+  </div>
+  <div>
+    <h2>Figure 5. Saving under each assumption</h2>
+    <svg viewBox="0 0 310 199"><text x="0" y="19" font-size="9">Registered setting</text><rect x="110" y="6" width="63.4" height="7" fill="#c4a46a"/><text x="176.4" y="12.5" font-size="7.5">13%</text><rect x="110" y="14" width="92.3" height="7" fill="#7a5a3a"/><text x="205.3" y="20.5" font-size="7.5">18%</text><rect x="110" y="22" width="107.3" height="7" fill="#1d3f5c"/><text x="220.3" y="28.5" font-size="7.5">21%</text><text x="0" y="46" font-size="9">Truck capacity 500 kg</text><rect x="110" y="33" width="58.4" height="7" fill="#c4a46a"/><text x="171.3" y="39.5" font-size="7.5">12%</text><rect x="110" y="41" width="96.0" height="7" fill="#7a5a3a"/><text x="209.0" y="47.5" font-size="7.5">19%</text><rect x="110" y="49" width="107.6" height="7" fill="#1d3f5c"/><text x="220.6" y="55.5" font-size="7.5">22%</text><text x="0" y="73" font-size="9">Truck capacity 1,200 kg</text><rect x="110" y="60" width="66.5" height="7" fill="#c4a46a"/><text x="179.6" y="66.5" font-size="7.5">13%</text><rect x="110" y="68" width="88.3" height="7" fill="#7a5a3a"/><text x="201.3" y="74.5" font-size="7.5">18%</text><rect x="110" y="76" width="97.4" height="7" fill="#1d3f5c"/><text x="210.4" y="82.5" font-size="7.5">19%</text><text x="0" y="100" font-size="9">Light containers</text><rect x="110" y="87" width="79.1" height="7" fill="#c4a46a"/><text x="192.1" y="93.5" font-size="7.5">16%</text><rect x="110" y="95" width="95.9" height="7" fill="#7a5a3a"/><text x="208.9" y="101.5" font-size="7.5">19%</text><rect x="110" y="103" width="101.5" height="7" fill="#1d3f5c"/><text x="214.4" y="109.5" font-size="7.5">20%</text><text x="0" y="127" font-size="9">Heavy containers</text><rect x="110" y="114" width="64.3" height="7" fill="#c4a46a"/><text x="177.3" y="120.5" font-size="7.5">13%</text><rect x="110" y="122" width="93.4" height="7" fill="#7a5a3a"/><text x="206.4" y="128.5" font-size="7.5">19%</text><rect x="110" y="130" width="100.3" height="7" fill="#1d3f5c"/><text x="213.3" y="136.5" font-size="7.5">20%</text><text x="0" y="154" font-size="9">Recycling points only</text><rect x="110" y="141" width="88.6" height="7" fill="#c4a46a"/><text x="201.6" y="147.5" font-size="7.5">18%</text><rect x="110" y="149" width="127.8" height="7" fill="#7a5a3a"/><text x="240.8" y="155.5" font-size="7.5">26%</text><rect x="110" y="157" width="121.1" height="7" fill="#1d3f5c"/><text x="234.1" y="163.5" font-size="7.5">24%</text><text x="0" y="181" font-size="9">Depot at city edge</text><rect x="110" y="168" width="36.4" height="7" fill="#c4a46a"/><text x="149.4" y="174.5" font-size="7.5">7%</text><rect x="110" y="176" width="58.1" height="7" fill="#7a5a3a"/><text x="171.2" y="182.5" font-size="7.5">12%</text><rect x="110" y="184" width="60.9" height="7" fill="#1d3f5c"/><text x="173.9" y="190.5" font-size="7.5">12%</text></svg>
+    <p class="note">Brown: genetic; blue: Clarke–Wright; gold: 2-opt.</p>
+  </div>
+</div>
+
+<h2>Table 1. Yearly saving of a collection district (Clarke–Wright instead of greedy; assumed 70 L/100 km, 25 MDL/L diesel, crew 120 MDL/h; €1 = 20.1 MDL)</h2>
+<table>
+<tr><th class="l">District</th><th>km</th><th>t CO<sub>2</sub></th><th>MDL</th><th>€</th><th>MDL (genetic)</th></tr>
+<tr><td class="l">50 containers, 3 rounds a week</td><td>6,928</td><td>12.9</td><td>141,112</td><td>7,021</td><td>142,959</td></tr>
+<tr><td class="l">100 containers, 3 rounds a week</td><td>9,786</td><td>18.2</td><td>198,308</td><td>9,866</td><td>177,611</td></tr>
+<tr><td class="l">150 containers, 3 rounds a week</td><td>13,981</td><td>26.0</td><td>284,028</td><td>14,131</td><td>213,775</td></tr>
+</table>
+<p class="note">Route order alone saves about 99 € per container per year, with no hardware; a sensor price of 350 € is a placeholder, not a quote. Plastic amounts, truck, depot, fuel price and crew cost are assumptions; there are no real fill-level data.</p>
+</body>
+</html>
