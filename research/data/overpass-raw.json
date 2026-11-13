@@ -1,0 +1,4875 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-13T11:59:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 586432606,
+  "lat": 47.0212460,
+  "lon": 28.8068181,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 837571653,
+  "lat": 47.0613288,
+  "lon": 28.7775576,
+  "tags": {
+    "amenity": "recycling",
+    "name": "Groapă de Gunoi",
+    "name:ru": "Мусорная яма"
+  }
+},
+{
+  "type": "node",
+  "id": 929917281,
+  "lat": 47.0031213,
+  "lon": 28.8076385,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 937339457,
+  "lat": 47.0428005,
+  "lon": 28.8616136,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 937348185,
+  "lat": 47.0390694,
+  "lon": 28.8606023,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 937348186,
+  "lat": 47.0387800,
+  "lon": 28.8635663,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 939440350,
+  "lat": 47.0353102,
+  "lon": 28.8605767,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 1099582478,
+  "lat": 47.0179532,
+  "lon": 28.8187603,
+  "tags": {
+    "amenity": "recycling",
+    "check_date": "2021-01-23",
+    "location": "overground",
+    "recycling:glass": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 1133509411,
+  "lat": 47.0188278,
+  "lon": 28.8325677,
+  "tags": {
+    "amenity": "recycling",
+    "location": "overground",
+    "recycling:cans": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 1217769582,
+  "lat": 47.0890303,
+  "lon": 28.8664673,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 1217769702,
+  "lat": 47.0881035,
+  "lon": 28.8647155,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 1396335676,
+  "lat": 47.0970407,
+  "lon": 28.8672269,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 1396335680,
+  "lat": 47.1023792,
+  "lon": 28.8678917,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 1398429570,
+  "lat": 47.0960659,
+  "lon": 28.8719708,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 1804124379,
+  "lat": 47.1142413,
+  "lon": 28.9011003,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 1829925718,
+  "lat": 47.0958605,
+  "lon": 28.8697422,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 1829925734,
+  "lat": 47.0957492,
+  "lon": 28.8703369,
+  "tags": {
+    "amenity": "recycling",
+    "location": "overground",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 2282387480,
+  "lat": 47.1056221,
+  "lon": 28.8142218,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 2282387487,
+  "lat": 47.1066741,
+  "lon": 28.8138006,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 2282387490,
+  "lat": 47.1071575,
+  "lon": 28.8132687,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 2283941455,
+  "lat": 47.0956389,
+  "lon": 28.8323502,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 2283941456,
+  "lat": 47.0956903,
+  "lon": 28.8320843,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 2283941464,
+  "lat": 47.0970799,
+  "lon": 28.8335976,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 2283941471,
+  "lat": 47.0981251,
+  "lon": 28.8274334,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 2283941473,
+  "lat": 47.0984526,
+  "lon": 28.8286712,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 2283941474,
+  "lat": 47.0985193,
+  "lon": 28.8285202,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 2283941482,
+  "lat": 47.0994493,
+  "lon": 28.8294699,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 2283941484,
+  "lat": 47.0999888,
+  "lon": 28.8281687,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 2284104131,
+  "lat": 47.0944096,
+  "lon": 28.8241933,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 2284104133,
+  "lat": 47.0953129,
+  "lon": 28.8234242,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 2284104134,
+  "lat": 47.0965673,
+  "lon": 28.8223632,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 2284104137,
+  "lat": 47.0971103,
+  "lon": 28.8218330,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 2284104143,
+  "lat": 47.0976532,
+  "lon": 28.8210445,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 2284104144,
+  "lat": 47.0978461,
+  "lon": 28.8255731,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 2284104148,
+  "lat": 47.0986310,
+  "lon": 28.8201131,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 2284104160,
+  "lat": 47.1006860,
+  "lon": 28.8250989,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 2284104168,
+  "lat": 47.1024775,
+  "lon": 28.8218601,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 2415674040,
+  "lat": 47.0010548,
+  "lon": 28.8207488,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 2422307718,
+  "lat": 47.0140990,
+  "lon": 28.8458846,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 2454082287,
+  "lat": 47.0424151,
+  "lon": 28.8633208,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 3063346436,
+  "lat": 47.0013879,
+  "lon": 28.8220000,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 3063346441,
+  "lat": 47.0033511,
+  "lon": 28.8177958,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 3076528544,
+  "lat": 47.0012932,
+  "lon": 28.8117229,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 3076528545,
+  "lat": 47.0017966,
+  "lon": 28.8128075,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 3076528546,
+  "lat": 47.0018442,
+  "lon": 28.8043999,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 3076528551,
+  "lat": 47.0024771,
+  "lon": 28.8089573,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 3076528554,
+  "lat": 47.0040374,
+  "lon": 28.8047822,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 3076528555,
+  "lat": 47.0042865,
+  "lon": 28.8065314,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 3076528563,
+  "lat": 47.0091410,
+  "lon": 28.8206897,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 3779853077,
+  "lat": 47.0664918,
+  "lon": 28.8466026,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 3785913772,
+  "lat": 47.0643007,
+  "lon": 28.8490943,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 3788771832,
+  "lat": 47.0670102,
+  "lon": 28.8451665,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3788885348,
+  "lat": 47.0656043,
+  "lon": 28.8443798,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 3796731861,
+  "lat": 47.0642331,
+  "lon": 28.8432303,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 3796731872,
+  "lat": 47.0660983,
+  "lon": 28.8422726,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 3796756159,
+  "lat": 47.0621882,
+  "lon": 28.8438148,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 3796844365,
+  "lat": 47.0643810,
+  "lon": 28.8412417,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 3796844369,
+  "lat": 47.0640539,
+  "lon": 28.8413396,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 3796844372,
+  "lat": 47.0631490,
+  "lon": 28.8417776,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 3796916537,
+  "lat": 47.0633361,
+  "lon": 28.8411692,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 3799273407,
+  "lat": 47.0643930,
+  "lon": 28.8353427,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 3799273408,
+  "lat": 47.0605925,
+  "lon": 28.8378470,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 3799273423,
+  "lat": 47.0625616,
+  "lon": 28.8366748,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 3799273428,
+  "lat": 47.0628949,
+  "lon": 28.8374240,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 3804603663,
+  "lat": 47.0548788,
+  "lon": 28.8504859,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 3813527355,
+  "lat": 47.0600774,
+  "lon": 28.8470007,
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "node",
+  "id": 4058579146,
+  "lat": 47.0573122,
+  "lon": 28.8473392,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 4117796229,
+  "lat": 47.0301033,
+  "lon": 28.8427359,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 4193097914,
+  "lat": 47.0440262,
+  "lon": 28.8910555,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 4193333259,
+  "lat": 47.0417758,
+  "lon": 28.8928407,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 4336248881,
+  "lat": 47.0446826,
+  "lon": 28.8625165,
+  "tags": {
+    "access": "private",
+    "amenity": "waste_disposal",
+    "note": "Containerul este scos numai noaptea pentru a deservi unitatea. Nu este destinat utilizării publice.",
+    "opening_hours": "night"
+  }
+},
+{
+  "type": "node",
+  "id": 4336248883,
+  "lat": 47.0450292,
+  "lon": 28.8660058,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 4336253022,
+  "lat": 47.0269923,
+  "lon": 28.8077096,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 4336253027,
+  "lat": 47.0249466,
+  "lon": 28.8088701,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 4336253028,
+  "lat": 47.0302200,
+  "lon": 28.8076181,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 4354772162,
+  "lat": 47.0048164,
+  "lon": 28.8258536,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 4365935092,
+  "lat": 46.9756096,
+  "lon": 28.8355337,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 4378959790,
+  "lat": 47.0033707,
+  "lon": 28.8205076,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 4412194989,
+  "lat": 46.9098198,
+  "lon": 28.8895121,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 4674563091,
+  "lat": 47.0405770,
+  "lon": 28.8609381,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 4718783290,
+  "lat": 47.0656741,
+  "lon": 28.8443378,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 4760503221,
+  "lat": 47.0552670,
+  "lon": 28.8887254,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 4760503222,
+  "lat": 47.0550955,
+  "lon": 28.8890773,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 4768258121,
+  "lat": 46.9972552,
+  "lon": 28.8743284,
+  "tags": {
+    "amenity": "recycling",
+    "name:ru": "приём макулатуры и бутылок"
+  }
+},
+{
+  "type": "node",
+  "id": 4768258122,
+  "lat": 46.9941230,
+  "lon": 28.8678241,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 4768264121,
+  "lat": 46.9942169,
+  "lon": 28.8680056,
+  "tags": {
+    "amenity": "recycling",
+    "name:ru": "приём бутылок"
+  }
+},
+{
+  "type": "node",
+  "id": 4848925622,
+  "lat": 47.0238408,
+  "lon": 28.8394485,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 4993916926,
+  "lat": 46.9874974,
+  "lon": 28.8655149,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 5355690924,
+  "lat": 47.0541094,
+  "lon": 28.8670608,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 5610838623,
+  "lat": 46.9799363,
+  "lon": 28.8881415,
+  "tags": {
+    "amenity": "recycling",
+    "name": "Colectare metal uzat",
+    "name:ru": "Прием металоломма"
+  }
+},
+{
+  "type": "node",
+  "id": 5617706123,
+  "lat": 46.9578749,
+  "lon": 28.9171292,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 5626877022,
+  "lat": 46.9541881,
+  "lon": 28.9239297,
+  "tags": {
+    "amenity": "recycling",
+    "name": "Punct de colectare a metalului uzat",
+    "name:en": "Punct de colectare a metalului uzat",
+    "name:ro": "Punct de colectare a metalului uzat",
+    "recycling:scrap_metal": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5647008421,
+  "lat": 46.9809975,
+  "lon": 28.8975335,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 5677753859,
+  "lat": 46.9583392,
+  "lon": 28.9181741,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 5871505185,
+  "lat": 46.9823137,
+  "lon": 28.8508251,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 6147610985,
+  "lat": 46.9860565,
+  "lon": 28.8387916,
+  "tags": {
+    "amenity": "waste_disposal",
+    "operator": "Управление коммунальной службы"
+  }
+},
+{
+  "type": "node",
+  "id": 6147632185,
+  "lat": 46.9853685,
+  "lon": 28.8358387,
+  "tags": {
+    "amenity": "waste_disposal",
+    "operator": "Управление коммунальной службы"
+  }
+},
+{
+  "type": "node",
+  "id": 6147989985,
+  "lat": 47.0079861,
+  "lon": 28.8525759,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 6148126686,
+  "lat": 46.9926519,
+  "lon": 28.8704347,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 6148129586,
+  "lat": 46.9994690,
+  "lon": 28.8614779,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 6148161985,
+  "lat": 47.0022388,
+  "lon": 28.8616230,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 6148202388,
+  "lat": 46.9946416,
+  "lon": 28.8754640,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 6458498085,
+  "lat": 46.9795647,
+  "lon": 28.8458457,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 6461988285,
+  "lat": 47.0110869,
+  "lon": 28.8279280,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 6461988287,
+  "lat": 47.0117120,
+  "lon": 28.8279109,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 6461988385,
+  "lat": 47.0104260,
+  "lon": 28.8278656,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 6461994687,
+  "lat": 47.0124087,
+  "lon": 28.8279785,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 6462022485,
+  "lat": 47.0137844,
+  "lon": 28.8279756,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 6514019885,
+  "lat": 47.0632465,
+  "lon": 28.8433564,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 6631032385,
+  "lat": 47.0632605,
+  "lon": 28.8346907,
+  "tags": {
+    "amenity": "recycling",
+    "name": "Paleti",
+    "name:en": "Pallets",
+    "name:ru": "Поддоны",
+    "operator": "191/1",
+    "phone": "060110210",
+    "website": "https://www.europalet.md/"
+  }
+},
+{
+  "type": "node",
+  "id": 6807214286,
+  "lat": 47.0126173,
+  "lon": 28.8473411,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 6913574285,
+  "lat": 47.0115323,
+  "lon": 28.8353069,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 6917511885,
+  "lat": 47.0057801,
+  "lon": 28.8342008,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 6938193485,
+  "lat": 47.0050419,
+  "lon": 28.8355413,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 6938940885,
+  "lat": 47.0066385,
+  "lon": 28.8500605,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 7006323300,
+  "lat": 47.0082898,
+  "lon": 28.8329118,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 7028627338,
+  "lat": 47.0670033,
+  "lon": 28.8451092,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 7589147485,
+  "lat": 46.9935739,
+  "lon": 28.8493399,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 7643955485,
+  "lat": 46.9832470,
+  "lon": 28.8491165,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 8282002676,
+  "lat": 47.0227418,
+  "lon": 28.8079894,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 8283549434,
+  "lat": 47.0223786,
+  "lon": 28.8051627,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 8283549689,
+  "lat": 47.0226851,
+  "lon": 28.8042753,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 8286440256,
+  "lat": 47.0234913,
+  "lon": 28.7961702,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 8286440629,
+  "lat": 47.0214646,
+  "lon": 28.8092019,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 8286440638,
+  "lat": 47.0222650,
+  "lon": 28.8111081,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 8298285216,
+  "lat": 47.0523826,
+  "lon": 28.8898164,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:batteries": "yes",
+    "recycling:bulbs": "yes",
+    "recycling:cans": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 8406672691,
+  "lat": 47.0210514,
+  "lon": 28.8155796,
+  "tags": {
+    "amenity": "waste_disposal",
+    "check_date": "2023-01-23"
+  }
+},
+{
+  "type": "node",
+  "id": 8507824867,
+  "lat": 47.0255356,
+  "lon": 28.7847031,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 8518126803,
+  "lat": 47.0022057,
+  "lon": 28.8514861,
+  "tags": {
+    "amenity": "waste_disposal",
+    "location": "overground"
+  }
+},
+{
+  "type": "node",
+  "id": 8548355801,
+  "lat": 47.0151340,
+  "lon": 28.8423197,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 8669448390,
+  "lat": 47.0629238,
+  "lon": 28.7612604,
+  "tags": {
+    "amenity": "waste_disposal",
+    "operator": "Groapă de Gunoi (neautorizată)"
+  }
+},
+{
+  "type": "node",
+  "id": 8669448391,
+  "lat": 47.0636388,
+  "lon": 28.7628756,
+  "tags": {
+    "amenity": "waste_disposal",
+    "operator": "Groapă de Gunoi (neautorizată)"
+  }
+},
+{
+  "type": "node",
+  "id": 8669448392,
+  "lat": 47.0632055,
+  "lon": 28.7633280,
+  "tags": {
+    "amenity": "waste_disposal",
+    "operator": "Groapă de Gunoi (neautorizată)"
+  }
+},
+{
+  "type": "node",
+  "id": 8669448393,
+  "lat": 47.0605850,
+  "lon": 28.7628414,
+  "tags": {
+    "amenity": "waste_disposal",
+    "operator": "Groapă de Gunoi (neautorizată)"
+  }
+},
+{
+  "type": "node",
+  "id": 8669448394,
+  "lat": 47.0615759,
+  "lon": 28.7647408,
+  "tags": {
+    "amenity": "waste_disposal",
+    "operator": "Groapă de Gunoi (neautorizată)"
+  }
+},
+{
+  "type": "node",
+  "id": 8669468850,
+  "lat": 47.0415735,
+  "lon": 28.7513526,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 8712571752,
+  "lat": 47.0322051,
+  "lon": 28.7868155,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 8714230257,
+  "lat": 47.0304506,
+  "lon": 28.7872253,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 9017967719,
+  "lat": 46.9829558,
+  "lon": 28.8542681,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 9017967722,
+  "lat": 46.9858733,
+  "lon": 28.8666577,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 9017980717,
+  "lat": 46.9843539,
+  "lon": 28.8564087,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 9017980719,
+  "lat": 46.9840582,
+  "lon": 28.8661980,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 9207348370,
+  "lat": 46.9414801,
+  "lon": 28.7762923,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 9294275724,
+  "lat": 46.9770226,
+  "lon": 28.8681275,
+  "tags": {
+    "access": "yes",
+    "amenity": "waste_disposal",
+    "waste": "trash"
+  }
+},
+{
+  "type": "node",
+  "id": 9309039372,
+  "lat": 46.9563393,
+  "lon": 28.7577459,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 9321586286,
+  "lat": 46.9528491,
+  "lon": 28.7697839,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 9353418650,
+  "lat": 46.9520570,
+  "lon": 28.7729075,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 9358210645,
+  "lat": 46.9901003,
+  "lon": 28.8218530,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 9358210646,
+  "lat": 46.9903244,
+  "lon": 28.8214269,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 9358959100,
+  "lat": 46.9915556,
+  "lon": 28.8224471,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 9363379956,
+  "lat": 46.9580567,
+  "lon": 28.7683360,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 9449501866,
+  "lat": 47.0382142,
+  "lon": 28.7660319,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 9977189595,
+  "lat": 46.9733567,
+  "lon": 28.8644771,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 10116301211,
+  "lat": 47.0276358,
+  "lon": 28.7990643,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11627765869,
+  "lat": 46.9441013,
+  "lon": 28.9262372,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11632168998,
+  "lat": 46.9379544,
+  "lon": 28.9258747,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11665057670,
+  "lat": 47.0298130,
+  "lon": 28.8186822,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11665098369,
+  "lat": 47.0204484,
+  "lon": 28.8326020,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11665099469,
+  "lat": 47.0195442,
+  "lon": 28.8340859,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11665106869,
+  "lat": 47.0182355,
+  "lon": 28.8358565,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11665113569,
+  "lat": 47.0156398,
+  "lon": 28.8396822,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11665116469,
+  "lat": 47.0147375,
+  "lon": 28.8410037,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11665120269,
+  "lat": 47.0132699,
+  "lon": 28.8432815,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11665121669,
+  "lat": 47.0125195,
+  "lon": 28.8443443,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11704106997,
+  "lat": 47.0277841,
+  "lon": 28.8206328,
+  "tags": {
+    "access": "yes",
+    "amenity": "waste_disposal",
+    "collection_times": "05:00-06:00",
+    "ele": "0.30",
+    "waste": "organic;trash;cigarettes;recycling;plastic"
+  }
+},
+{
+  "type": "node",
+  "id": 11704107000,
+  "lat": 47.0277713,
+  "lon": 28.8206125,
+  "tags": {
+    "amenity": "waste_disposal",
+    "operator": "Autosalubritate IM"
+  }
+},
+{
+  "type": "node",
+  "id": 11704824119,
+  "lat": 47.0269354,
+  "lon": 28.8217135,
+  "tags": {
+    "amenity": "waste_disposal",
+    "operator": "Autosalubritate IM"
+  }
+},
+{
+  "type": "node",
+  "id": 11704824120,
+  "lat": 47.0268663,
+  "lon": 28.8217367,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11704830042,
+  "lat": 47.0306604,
+  "lon": 28.8184438,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11704853118,
+  "lat": 47.0292522,
+  "lon": 28.8210367,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11704853119,
+  "lat": 47.0292585,
+  "lon": 28.8210631,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11711300820,
+  "lat": 47.0275887,
+  "lon": 28.8217603,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11716782957,
+  "lat": 47.0270517,
+  "lon": 28.8231925,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11716782958,
+  "lat": 47.0270434,
+  "lon": 28.8231778,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11716782959,
+  "lat": 47.0270346,
+  "lon": 28.8231648,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11725356127,
+  "lat": 47.0272949,
+  "lon": 28.8182100,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11726443570,
+  "lat": 47.0246035,
+  "lon": 28.8206858,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11726451669,
+  "lat": 47.0241048,
+  "lon": 28.8217730,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11726453369,
+  "lat": 47.0233376,
+  "lon": 28.8229325,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11726453470,
+  "lat": 47.0222768,
+  "lon": 28.8241045,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11726456969,
+  "lat": 47.0215298,
+  "lon": 28.8248719,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11726458469,
+  "lat": 47.0243014,
+  "lon": 28.8282942,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11737046810,
+  "lat": 47.0270977,
+  "lon": 28.8242153,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11737801562,
+  "lat": 47.0252317,
+  "lon": 28.8220167,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11737801563,
+  "lat": 47.0252223,
+  "lon": 28.8219983,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11739388941,
+  "lat": 47.0289203,
+  "lon": 28.8192030,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11739388942,
+  "lat": 47.0289285,
+  "lon": 28.8192179,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11739388943,
+  "lat": 47.0289359,
+  "lon": 28.8192300,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11739388944,
+  "lat": 47.0289124,
+  "lon": 28.8191900,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11745984136,
+  "lat": 47.0252135,
+  "lon": 28.8170997,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11821078493,
+  "lat": 47.0277496,
+  "lon": 28.8453624,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 11823803780,
+  "lat": 47.0243351,
+  "lon": 28.8233512,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11823803781,
+  "lat": 47.0233396,
+  "lon": 28.8254703,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11823804271,
+  "lat": 47.0258740,
+  "lon": 28.8216044,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11823804273,
+  "lat": 47.0219186,
+  "lon": 28.8277700,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11823805771,
+  "lat": 47.0251931,
+  "lon": 28.8226665,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11823817969,
+  "lat": 47.0220739,
+  "lon": 28.8273986,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11823819869,
+  "lat": 47.0208746,
+  "lon": 28.8291872,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11823819870,
+  "lat": 47.0197657,
+  "lon": 28.8308008,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11823819871,
+  "lat": 47.0193548,
+  "lon": 28.8306864,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11823819872,
+  "lat": 47.0190061,
+  "lon": 28.8319077,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11823819873,
+  "lat": 47.0184979,
+  "lon": 28.8326931,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11823820772,
+  "lat": 47.0158698,
+  "lon": 28.8365716,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11823820970,
+  "lat": 47.0145767,
+  "lon": 28.8385324,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11823830269,
+  "lat": 47.0174358,
+  "lon": 28.8342519,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11823832170,
+  "lat": 47.0170161,
+  "lon": 28.8352871,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11823846170,
+  "lat": 47.0145690,
+  "lon": 28.8396629,
+  "tags": {
+    "amenity": "waste_disposal",
+    "covered": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11840766769,
+  "lat": 46.9927555,
+  "lon": 28.8466118,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 11883476785,
+  "lat": 47.0496125,
+  "lon": 28.8580923,
+  "tags": {
+    "amenity": "waste_disposal",
+    "waste": "trash"
+  }
+},
+{
+  "type": "node",
+  "id": 12047205450,
+  "lat": 46.9165267,
+  "lon": 28.8042477,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12047205451,
+  "lat": 46.9163781,
+  "lon": 28.8096737,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 12231635498,
+  "lat": 47.0385360,
+  "lon": 28.8976942,
+  "tags": {
+    "access": "yes",
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 12525952365,
+  "lat": 46.9789110,
+  "lon": 28.8345343,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 12645703647,
+  "lat": 47.0289287,
+  "lon": 28.8192432,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 12645703648,
+  "lat": 47.0289221,
+  "lon": 28.8192281,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 12731777032,
+  "lat": 47.0277565,
+  "lon": 28.8205930,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 12732433499,
+  "lat": 47.0269331,
+  "lon": 28.8217186,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 12732433500,
+  "lat": 47.0269305,
+  "lon": 28.8217233,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 12732442401,
+  "lat": 47.0269756,
+  "lon": 28.8217387,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 12732442402,
+  "lat": 47.0269797,
+  "lon": 28.8217455,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 12770138699,
+  "lat": 47.0284607,
+  "lon": 28.8205513,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 12770173511,
+  "lat": 47.0286969,
+  "lon": 28.8213114,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 12770188001,
+  "lat": 47.0292483,
+  "lon": 28.8210494,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 12770220127,
+  "lat": 47.0270920,
+  "lon": 28.8242111,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 12770220128,
+  "lat": 47.0270860,
+  "lon": 28.8242075,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 12772956473,
+  "lat": 47.0283298,
+  "lon": 28.8225314,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 12772956475,
+  "lat": 47.0283117,
+  "lon": 28.8225639,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 13030811710,
+  "lat": 47.0024463,
+  "lon": 28.8502649,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 13030817321,
+  "lat": 46.9971469,
+  "lon": 28.8525493,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13030821059,
+  "lat": 47.0047178,
+  "lon": 28.8558079,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 13030826779,
+  "lat": 47.0024166,
+  "lon": 28.8539820,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 13030830041,
+  "lat": 46.9972037,
+  "lon": 28.8525231,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 13030835936,
+  "lat": 47.0043940,
+  "lon": 28.8585927,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 13030839744,
+  "lat": 47.0015141,
+  "lon": 28.8570146,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 13030839745,
+  "lat": 46.9952709,
+  "lon": 28.8526488,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 13030843835,
+  "lat": 46.9952749,
+  "lon": 28.8525666,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13051472586,
+  "lat": 46.9815436,
+  "lon": 28.8581018,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13051477587,
+  "lat": 46.9815007,
+  "lon": 28.8581770,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 13051481332,
+  "lat": 46.9796808,
+  "lon": 28.8557739,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13051503636,
+  "lat": 46.9797262,
+  "lon": 28.8557070,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 13065043496,
+  "lat": 46.9842294,
+  "lon": 28.8588168,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 13065052274,
+  "lat": 46.9841909,
+  "lon": 28.8587811,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13068039036,
+  "lat": 46.9907672,
+  "lon": 28.8596276,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13072876671,
+  "lat": 46.9842807,
+  "lon": 28.8564657,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13072895963,
+  "lat": 46.9816050,
+  "lon": 28.8529625,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 13078296064,
+  "lat": 46.9835293,
+  "lon": 28.8514975,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13078316242,
+  "lat": 46.9822866,
+  "lon": 28.8508814,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13078319341,
+  "lat": 46.9836085,
+  "lon": 28.8514584,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 13078320505,
+  "lat": 46.9816059,
+  "lon": 28.8549840,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 13078335746,
+  "lat": 46.9815552,
+  "lon": 28.8549386,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13093962657,
+  "lat": 47.0103849,
+  "lon": 28.8278811,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13093977173,
+  "lat": 47.0150616,
+  "lon": 28.8268162,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13093979429,
+  "lat": 47.0179680,
+  "lon": 28.8285871,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 13093984282,
+  "lat": 47.0180018,
+  "lon": 28.8286345,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13093992231,
+  "lat": 47.0150307,
+  "lon": 28.8268528,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 13154885633,
+  "lat": 46.9972203,
+  "lon": 28.8356969,
+  "tags": {
+    "amenity": "waste_disposal",
+    "waste": "mixed"
+  }
+},
+{
+  "type": "node",
+  "id": 13154885634,
+  "lat": 46.9960992,
+  "lon": 28.8346210,
+  "tags": {
+    "amenity": "waste_disposal",
+    "waste": "mixed"
+  }
+},
+{
+  "type": "node",
+  "id": 13154901661,
+  "lat": 46.9998973,
+  "lon": 28.8407653,
+  "tags": {
+    "amenity": "recycling",
+    "building": "yes",
+    "building:levels": "1",
+    "recycling:glass_bottles": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13543365405,
+  "lat": 47.0608704,
+  "lon": 28.8932115,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 13543365568,
+  "lat": 47.0613647,
+  "lon": 28.8947883,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 13543365597,
+  "lat": 47.0593108,
+  "lon": 28.8930525,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 13584939262,
+  "lat": 46.9107373,
+  "lon": 28.8869675,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 13617510808,
+  "lat": 46.9722824,
+  "lon": 28.8527543,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 13619294670,
+  "lat": 46.9738479,
+  "lon": 28.8546224,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 13634815722,
+  "lat": 46.9753990,
+  "lon": 28.8537977,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13781000640,
+  "lat": 47.0257950,
+  "lon": 28.7747832,
+  "tags": {
+    "access": "private",
+    "amenity": "waste_disposal",
+    "waste": "household;mixed"
+  }
+},
+{
+  "type": "node",
+  "id": 13884340092,
+  "lat": 47.0049190,
+  "lon": 28.8528800,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 13918265724,
+  "lat": 46.9741231,
+  "lon": 28.8517049,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 13918265725,
+  "lat": 46.9741136,
+  "lon": 28.8516895,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 13918265726,
+  "lat": 46.9741036,
+  "lon": 28.8516733,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 13956012203,
+  "lat": 47.0100315,
+  "lon": 28.8622630,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 13989255571,
+  "lat": 47.0082444,
+  "lon": 28.8492394,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:plastic": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 13994250491,
+  "lat": 47.0055879,
+  "lon": 28.8471103,
+  "tags": {
+    "amenity": "waste_disposal",
+    "waste": "trash"
+  }
+},
+{
+  "type": "node",
+  "id": 14003978964,
+  "lat": 47.0055743,
+  "lon": 28.8470878,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:plastic": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 14003978973,
+  "lat": 47.0091060,
+  "lon": 28.8472716,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 14005792544,
+  "lat": 47.0066178,
+  "lon": 28.8472076,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 14005792554,
+  "lat": 47.0085344,
+  "lon": 28.8463590,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 14005964722,
+  "lat": 47.0015583,
+  "lon": 28.8391020,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 14005964728,
+  "lat": 47.0011487,
+  "lon": 28.8389726,
+  "tags": {
+    "amenity": "waste_disposal",
+    "covered": "yes",
+    "waste": "trash"
+  }
+},
+{
+  "type": "node",
+  "id": 14005964729,
+  "lat": 47.0011723,
+  "lon": 28.8389004,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:plastic": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 14007779566,
+  "lat": 47.0009452,
+  "lon": 28.8384424,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 14016712197,
+  "lat": 47.0003958,
+  "lon": 28.8398999,
+  "tags": {
+    "amenity": "waste_disposal",
+    "covered": "yes",
+    "waste": "trash"
+  }
+},
+{
+  "type": "node",
+  "id": 14021374801,
+  "lat": 46.9998878,
+  "lon": 28.8398928,
+  "tags": {
+    "amenity": "waste_disposal",
+    "covered": "yes",
+    "waste": "trash"
+  }
+},
+{
+  "type": "node",
+  "id": 14021374802,
+  "lat": 46.9998476,
+  "lon": 28.8398697,
+  "tags": {
+    "amenity": "recycling",
+    "covered": "yes",
+    "recycling:plastic": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 14024540411,
+  "lat": 47.0005798,
+  "lon": 28.8407827,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:batteries": "yes",
+    "recycling:cardboard": "yes",
+    "recycling:light_bulbs": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic": "yes",
+    "recycling:small_appliances": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 14040218006,
+  "lat": 47.0003583,
+  "lon": 28.8399119,
+  "tags": {
+    "amenity": "recycling",
+    "covered": "yes",
+    "recycling:plastic": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 14047606270,
+  "lat": 47.0001453,
+  "lon": 28.8392108,
+  "tags": {
+    "amenity": "waste_disposal",
+    "covered": "yes",
+    "waste": "trash"
+  }
+},
+{
+  "type": "node",
+  "id": 14047607994,
+  "lat": 47.0010143,
+  "lon": 28.8382583,
+  "tags": {
+    "amenity": "waste_disposal",
+    "covered": "yes",
+    "waste": "trash"
+  }
+},
+{
+  "type": "node",
+  "id": 14065734179,
+  "lat": 47.0175696,
+  "lon": 28.8305642,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 14065737197,
+  "lat": 47.0170916,
+  "lon": 28.8292034,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 14065756890,
+  "lat": 47.0172704,
+  "lon": 28.8286952,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 14065760551,
+  "lat": 47.0164575,
+  "lon": 28.8302026,
+  "tags": {
+    "amenity": "recycling",
+    "covered": "yes",
+    "recycling:cans": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 14065770964,
+  "lat": 47.0188383,
+  "lon": 28.8325815,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 14065772176,
+  "lat": 47.0164764,
+  "lon": 28.8301710,
+  "tags": {
+    "amenity": "waste_disposal",
+    "covered": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14065779358,
+  "lat": 47.0199662,
+  "lon": 28.8363009,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 14065814967,
+  "lat": 47.0164304,
+  "lon": 28.8316532,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 14065817681,
+  "lat": 47.0124597,
+  "lon": 28.8362383,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 14065818929,
+  "lat": 47.0174193,
+  "lon": 28.8331229,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 14065818932,
+  "lat": 47.0147988,
+  "lon": 28.8320733,
+  "tags": {
+    "amenity": "recycling",
+    "covered": "yes",
+    "recycling:cans": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 14065818936,
+  "lat": 47.0152323,
+  "lon": 28.8328525,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 14065819576,
+  "lat": 47.0180972,
+  "lon": 28.8340353,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 14065821646,
+  "lat": 47.0188324,
+  "lon": 28.8325736,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 14065821837,
+  "lat": 47.0147872,
+  "lon": 28.8320558,
+  "tags": {
+    "amenity": "waste_disposal",
+    "covered": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14065823581,
+  "lat": 47.0184781,
+  "lon": 28.8327175,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 14065823605,
+  "lat": 47.0161693,
+  "lon": 28.8332910,
+  "tags": {
+    "amenity": "waste_disposal",
+    "covered": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14065827681,
+  "lat": 47.0175816,
+  "lon": 28.8305829,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 14065827892,
+  "lat": 47.0152422,
+  "lon": 28.8328664,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 14065830303,
+  "lat": 47.0180808,
+  "lon": 28.8340128,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 14065830888,
+  "lat": 47.0124385,
+  "lon": 28.8362697,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 14065830889,
+  "lat": 47.0161595,
+  "lon": 28.8333076,
+  "tags": {
+    "amenity": "recycling",
+    "covered": "yes",
+    "recycling:cans": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 14065831141,
+  "lat": 47.0155389,
+  "lon": 28.8316050,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:cans": "yes",
+    "recycling:plastic_bottles": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 14065831929,
+  "lat": 47.0164410,
+  "lon": 28.8316702,
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 14065833713,
+  "lat": 47.0174346,
+  "lon": 28.8331450,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 14065833835,
+  "lat": 47.0155584,
+  "lon": 28.8315735,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 14100815652,
+  "lat": 47.0719211,
+  "lon": 28.7386599,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 14121846115,
+  "lat": 46.9996167,
+  "lon": 28.8718863,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 14121846116,
+  "lat": 46.9983766,
+  "lon": 28.8693033,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 14121846117,
+  "lat": 46.9983551,
+  "lon": 28.8692596,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:plastic": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 14121846118,
+  "lat": 46.9995993,
+  "lon": 28.8718404,
+  "tags": {
+    "amenity": "recycling",
+    "recycling:glass": "yes",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "node",
+  "id": 14121904680,
+  "lat": 46.9980735,
+  "lon": 28.8725827,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 14365643374,
+  "lat": 47.0280215,
+  "lon": 28.8211981,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 14366515960,
+  "lat": 47.0288200,
+  "lon": 28.8213033,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 14371384177,
+  "lat": 46.9972001,
+  "lon": 28.8547359,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 59332421,
+  "center": {
+    "lat": 47.0369128,
+    "lon": 28.8584191
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 72384984,
+  "center": {
+    "lat": 46.9887005,
+    "lon": 28.8218259
+  },
+  "tags": {
+    "amenity": "recycling",
+    "barrier": "wall"
+  }
+},
+{
+  "type": "way",
+  "id": 161871252,
+  "center": {
+    "lat": 47.0205036,
+    "lon": 28.8541128
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 161871253,
+  "center": {
+    "lat": 47.0209587,
+    "lon": 28.8551673
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 233209511,
+  "center": {
+    "lat": 46.9997275,
+    "lon": 28.8202120
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 374423182,
+  "center": {
+    "lat": 47.0608193,
+    "lon": 28.8436634
+  },
+  "tags": {
+    "amenity": "recycling",
+    "recycling:clothes": "yes",
+    "recycling:glass": "yes",
+    "recycling:glass_bottles": "yes",
+    "recycling:paper": "yes",
+    "recycling:plastic": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 404661197,
+  "center": {
+    "lat": 47.0453564,
+    "lon": 28.8604271
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 404661198,
+  "center": {
+    "lat": 47.0475110,
+    "lon": 28.8604058
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 435724541,
+  "center": {
+    "lat": 47.0269922,
+    "lon": 28.8077106
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 435724542,
+  "center": {
+    "lat": 47.0249391,
+    "lon": 28.8088529
+  },
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "way",
+  "id": 437684680,
+  "center": {
+    "lat": 47.0047915,
+    "lon": 28.8258433
+  },
+  "tags": {
+    "amenity": "recycling"
+  }
+},
+{
+  "type": "way",
+  "id": 891044737,
+  "center": {
+    "lat": 47.0291112,
+    "lon": 28.8818785
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 891044738,
+  "center": {
+    "lat": 47.0303162,
+    "lon": 28.8828962
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 891084211,
+  "center": {
+    "lat": 47.0227500,
+    "lon": 28.8079908
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 891230024,
+  "center": {
+    "lat": 47.0223784,
+    "lon": 28.8051647
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 891230098,
+  "center": {
+    "lat": 47.0226893,
+    "lon": 28.8042806
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 891521573,
+  "center": {
+    "lat": 47.0234910,
+    "lon": 28.7961710
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 891658000,
+  "center": {
+    "lat": 47.0212421,
+    "lon": 28.8068195
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 891808439,
+  "center": {
+    "lat": 46.9879702,
+    "lon": 28.8837877
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 891820196,
+  "center": {
+    "lat": 47.0278076,
+    "lon": 28.8076076
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 891913392,
+  "center": {
+    "lat": 47.0294671,
+    "lon": 28.8072896
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 891913397,
+  "center": {
+    "lat": 47.0302221,
+    "lon": 28.8076191
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 891913448,
+  "center": {
+    "lat": 47.0313629,
+    "lon": 28.8046172
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 892169002,
+  "center": {
+    "lat": 47.0299601,
+    "lon": 28.8048305
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 892227477,
+  "center": {
+    "lat": 47.0309571,
+    "lon": 28.8074599
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 893007515,
+  "center": {
+    "lat": 47.0280221,
+    "lon": 28.7997012
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 893007597,
+  "center": {
+    "lat": 47.0267735,
+    "lon": 28.7972944
+  },
+  "tags": {
+    "amenity": "waste_disposal",
+    "check_date": "2021-01-23"
+  }
+},
+{
+  "type": "way",
+  "id": 893028525,
+  "center": {
+    "lat": 47.0254482,
+    "lon": 28.7936065
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 893073287,
+  "center": {
+    "lat": 47.0250256,
+    "lon": 28.7922891
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 894446044,
+  "center": {
+    "lat": 47.0248263,
+    "lon": 28.7950662
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 894446045,
+  "center": {
+    "lat": 47.0246669,
+    "lon": 28.7950142
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 894446127,
+  "center": {
+    "lat": 47.0308006,
+    "lon": 28.7915899
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 894450775,
+  "center": {
+    "lat": 47.0287292,
+    "lon": 28.7940916
+  },
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 894673810,
+  "center": {
+    "lat": 47.0302169,
+    "lon": 28.7950353
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 895020614,
+  "center": {
+    "lat": 47.0301280,
+    "lon": 28.8084494
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 895218122,
+  "center": {
+    "lat": 47.0240078,
+    "lon": 28.7912314
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 895218255,
+  "center": {
+    "lat": 47.0226473,
+    "lon": 28.7920769
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 895300693,
+  "center": {
+    "lat": 47.0185504,
+    "lon": 28.7973115
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 895300748,
+  "center": {
+    "lat": 47.0200126,
+    "lon": 28.7979480
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 905244173,
+  "center": {
+    "lat": 47.0236586,
+    "lon": 28.8189152
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 910569924,
+  "center": {
+    "lat": 47.0357599,
+    "lon": 28.7633697
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 910583595,
+  "center": {
+    "lat": 47.0340635,
+    "lon": 28.7681798
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 911687358,
+  "center": {
+    "lat": 47.0184808,
+    "lon": 28.7945555
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 912510597,
+  "center": {
+    "lat": 47.0001027,
+    "lon": 28.7803482
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 914485132,
+  "center": {
+    "lat": 47.0289753,
+    "lon": 28.7691899
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 914485146,
+  "center": {
+    "lat": 47.0283539,
+    "lon": 28.7682179
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 914485147,
+  "center": {
+    "lat": 47.0286306,
+    "lon": 28.7686381
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 914784198,
+  "center": {
+    "lat": 47.0247531,
+    "lon": 28.7865188
+  },
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 915944525,
+  "center": {
+    "lat": 47.0256534,
+    "lon": 28.7850916
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 918800567,
+  "center": {
+    "lat": 47.0334042,
+    "lon": 28.7641160
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 923893594,
+  "center": {
+    "lat": 47.0272219,
+    "lon": 28.7843118
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 924023210,
+  "center": {
+    "lat": 47.0279801,
+    "lon": 28.7862663
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 924860173,
+  "center": {
+    "lat": 47.0297470,
+    "lon": 28.7812198
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 925267063,
+  "center": {
+    "lat": 47.0307067,
+    "lon": 28.7797133
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 925267103,
+  "center": {
+    "lat": 47.0315073,
+    "lon": 28.7789445
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 925826505,
+  "center": {
+    "lat": 47.0348451,
+    "lon": 28.7756173
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 925844560,
+  "center": {
+    "lat": 47.0354099,
+    "lon": 28.7738929
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 925858413,
+  "center": {
+    "lat": 47.0363105,
+    "lon": 28.7722726
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 926828348,
+  "center": {
+    "lat": 47.0394404,
+    "lon": 28.7650841
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 926828349,
+  "center": {
+    "lat": 47.0394836,
+    "lon": 28.7650348
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 926828378,
+  "center": {
+    "lat": 47.0399199,
+    "lon": 28.7633494
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 926839629,
+  "center": {
+    "lat": 47.0404585,
+    "lon": 28.7638069
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 926839631,
+  "center": {
+    "lat": 47.0405027,
+    "lon": 28.7637616
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 926839632,
+  "center": {
+    "lat": 47.0405390,
+    "lon": 28.7637464
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 926851496,
+  "center": {
+    "lat": 47.0403206,
+    "lon": 28.7619417
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 929789126,
+  "center": {
+    "lat": 47.0457511,
+    "lon": 28.7669900
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 929804066,
+  "center": {
+    "lat": 47.0458568,
+    "lon": 28.7694559
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 929830353,
+  "center": {
+    "lat": 47.0433610,
+    "lon": 28.7681369
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 930347848,
+  "center": {
+    "lat": 47.0476357,
+    "lon": 28.7683818
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 932271140,
+  "center": {
+    "lat": 47.0211974,
+    "lon": 28.7975211
+  },
+  "tags": {
+    "addr:city": "Chișinău",
+    "addr:country": "MD",
+    "addr:district": "Municipiul Chișinău",
+    "addr:street": "Strada Drumul Taberei",
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 936458929,
+  "center": {
+    "lat": 47.0382455,
+    "lon": 28.7715283
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 936843883,
+  "center": {
+    "lat": 47.0376944,
+    "lon": 28.7753602
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 937817135,
+  "center": {
+    "lat": 47.0365545,
+    "lon": 28.7785372
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 940962937,
+  "center": {
+    "lat": 47.0295635,
+    "lon": 28.7961703
+  },
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 940972941,
+  "center": {
+    "lat": 47.0300584,
+    "lon": 28.7991782
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 942908340,
+  "center": {
+    "lat": 47.0314750,
+    "lon": 28.7939395
+  },
+  "tags": {
+    "addr:city": "Chișinău",
+    "addr:country": "MD",
+    "addr:district": "Municipiul Chișinău",
+    "addr:street": "Strada Doina și Ion Aldea-Teodorovici",
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 945142382,
+  "center": {
+    "lat": 47.0345940,
+    "lon": 28.8000546
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 945782675,
+  "center": {
+    "lat": 47.0346248,
+    "lon": 28.8032364
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 945842475,
+  "center": {
+    "lat": 47.0352697,
+    "lon": 28.8084713
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 945852132,
+  "center": {
+    "lat": 47.0372511,
+    "lon": 28.8073393
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 945958658,
+  "center": {
+    "lat": 47.0369601,
+    "lon": 28.8088938
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 946523168,
+  "center": {
+    "lat": 47.0386519,
+    "lon": 28.8009950
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 947827065,
+  "center": {
+    "lat": 47.0411684,
+    "lon": 28.7945145
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 948173833,
+  "center": {
+    "lat": 47.0423198,
+    "lon": 28.7931923
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 948173834,
+  "center": {
+    "lat": 47.0422553,
+    "lon": 28.7924636
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 948733433,
+  "center": {
+    "lat": 47.0429480,
+    "lon": 28.7904270
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 949138133,
+  "center": {
+    "lat": 47.0441647,
+    "lon": 28.7853785
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 962333370,
+  "center": {
+    "lat": 47.0397914,
+    "lon": 28.8089720
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 963076024,
+  "center": {
+    "lat": 47.0413581,
+    "lon": 28.8160276
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 965150880,
+  "center": {
+    "lat": 47.0383500,
+    "lon": 28.8184690
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 988063291,
+  "center": {
+    "lat": 46.9604901,
+    "lon": 28.7547193
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 988063294,
+  "center": {
+    "lat": 46.9600867,
+    "lon": 28.7543178
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 997088052,
+  "center": {
+    "lat": 46.9374039,
+    "lon": 28.7856546
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1000878967,
+  "center": {
+    "lat": 46.9461168,
+    "lon": 28.7731677
+  },
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 1001770393,
+  "center": {
+    "lat": 46.9467904,
+    "lon": 28.7765665
+  },
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 1006196878,
+  "center": {
+    "lat": 46.9778043,
+    "lon": 28.7694418
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1007567859,
+  "center": {
+    "lat": 47.0177432,
+    "lon": 28.7479258
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "waste_disposal",
+    "operator": "Manevla-Com",
+    "waste": "trash"
+  }
+},
+{
+  "type": "way",
+  "id": 1008918409,
+  "center": {
+    "lat": 46.9566158,
+    "lon": 28.7585140
+  },
+  "tags": {
+    "addr:city": "Ialoveni",
+    "addr:country": "MD",
+    "addr:street": "Strada Timișoara",
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1012966676,
+  "center": {
+    "lat": 46.9608532,
+    "lon": 28.7682253
+  },
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 1035158164,
+  "center": {
+    "lat": 46.9628743,
+    "lon": 28.8880009
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1057640214,
+  "center": {
+    "lat": 46.9726034,
+    "lon": 28.8489773
+  },
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 1059175254,
+  "center": {
+    "lat": 46.9802107,
+    "lon": 28.8394939
+  },
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1059175257,
+  "center": {
+    "lat": 46.9802423,
+    "lon": 28.8394367
+  },
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1059202309,
+  "center": {
+    "lat": 46.9793755,
+    "lon": 28.8382710
+  },
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1059301758,
+  "center": {
+    "lat": 46.9797784,
+    "lon": 28.8378128
+  },
+  "tags": {
+    "addr:city": "Codru",
+    "addr:country": "MD",
+    "addr:street": "Strada Grenoble",
+    "amenity": "recycling",
+    "building": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1059473250,
+  "center": {
+    "lat": 46.9838557,
+    "lon": 28.8322796
+  },
+  "tags": {
+    "addr:city": "Codru",
+    "addr:country": "MD",
+    "addr:street": "Strada Grenoble",
+    "amenity": "recycling",
+    "building": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1059571912,
+  "center": {
+    "lat": 46.9834978,
+    "lon": 28.8342766
+  },
+  "tags": {
+    "addr:city": "Codru",
+    "addr:country": "MD",
+    "addr:street": "Strada Grenoble",
+    "amenity": "recycling",
+    "building": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1059802673,
+  "center": {
+    "lat": 46.9501654,
+    "lon": 28.8315909
+  },
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1059857197,
+  "center": {
+    "lat": 46.9545638,
+    "lon": 28.8374315
+  },
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1059880754,
+  "center": {
+    "lat": 46.9567087,
+    "lon": 28.8378452
+  },
+  "tags": {
+    "addr:city": "Codru",
+    "addr:country": "MD",
+    "addr:street": "Strada Valea Apelor",
+    "amenity": "recycling",
+    "building": "yes",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1068261158,
+  "center": {
+    "lat": 47.0341260,
+    "lon": 28.8247783
+  },
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 1095119568,
+  "center": {
+    "lat": 46.9784231,
+    "lon": 28.8993402
+  },
+  "tags": {
+    "amenity": "recycling",
+    "recycling_type": "container"
+  }
+},
+{
+  "type": "way",
+  "id": 1154593605,
+  "center": {
+    "lat": 47.0335122,
+    "lon": 28.8441250
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "waste_disposal",
+    "waste": "mixed"
+  }
+},
+{
+  "type": "way",
+  "id": 1186595323,
+  "center": {
+    "lat": 47.0914438,
+    "lon": 28.7639329
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1251583372,
+  "center": {
+    "lat": 46.9376248,
+    "lon": 28.9462095
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1255990574,
+  "center": {
+    "lat": 46.9928704,
+    "lon": 28.9088403
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1385362144,
+  "center": {
+    "lat": 46.9809195,
+    "lon": 28.8604641
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1385362146,
+  "center": {
+    "lat": 46.9814676,
+    "lon": 28.8624009
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1418118602,
+  "center": {
+    "lat": 47.0158536,
+    "lon": 28.7442062
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1425760483,
+  "center": {
+    "lat": 46.9539477,
+    "lon": 28.7614795
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1467583433,
+  "center": {
+    "lat": 46.9819384,
+    "lon": 28.9332384
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1476494970,
+  "center": {
+    "lat": 47.0594418,
+    "lon": 28.8960231
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1477369791,
+  "center": {
+    "lat": 47.0601492,
+    "lon": 28.8933509
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1479222770,
+  "center": {
+    "lat": 47.0570680,
+    "lon": 28.8877441
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1483919330,
+  "center": {
+    "lat": 46.9728683,
+    "lon": 28.8544577
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1483919332,
+  "center": {
+    "lat": 46.9734792,
+    "lon": 28.8536095
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1485281557,
+  "center": {
+    "lat": 46.9741604,
+    "lon": 28.8516958
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1485539546,
+  "center": {
+    "lat": 46.9732724,
+    "lon": 28.8511927
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1485539547,
+  "center": {
+    "lat": 46.9733523,
+    "lon": 28.8510731
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1485539548,
+  "center": {
+    "lat": 46.9740705,
+    "lon": 28.8567994
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1486208513,
+  "center": {
+    "lat": 46.9750329,
+    "lon": 28.8526582
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1486208537,
+  "center": {
+    "lat": 46.9733352,
+    "lon": 28.8509270
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1486208545,
+  "center": {
+    "lat": 46.9747816,
+    "lon": 28.8506448
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1486208546,
+  "center": {
+    "lat": 46.9747079,
+    "lon": 28.8498355
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1486538835,
+  "center": {
+    "lat": 46.9760684,
+    "lon": 28.8572493
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1486543422,
+  "center": {
+    "lat": 46.9781083,
+    "lon": 28.8473581
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1487318806,
+  "center": {
+    "lat": 46.9754263,
+    "lon": 28.8537729
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1487318822,
+  "center": {
+    "lat": 46.9760122,
+    "lon": 28.8698550
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1487728534,
+  "center": {
+    "lat": 46.9833337,
+    "lon": 28.8492513
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1495746593,
+  "center": {
+    "lat": 46.9777388,
+    "lon": 28.8509069
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1497815748,
+  "center": {
+    "lat": 46.9787096,
+    "lon": 28.8493339
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1497815749,
+  "center": {
+    "lat": 46.9786538,
+    "lon": 28.8493534
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1497815753,
+  "center": {
+    "lat": 46.9774312,
+    "lon": 28.8530738
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1502226358,
+  "center": {
+    "lat": 47.0491301,
+    "lon": 28.8608698
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1502226359,
+  "center": {
+    "lat": 47.0497443,
+    "lon": 28.8581434
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1508987720,
+  "center": {
+    "lat": 46.9803723,
+    "lon": 28.8351148
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "waste_disposal",
+    "waste": "mixed"
+  }
+},
+{
+  "type": "way",
+  "id": 1508987721,
+  "center": {
+    "lat": 46.9804249,
+    "lon": 28.8350830
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "waste_disposal",
+    "waste": "mixed"
+  }
+},
+{
+  "type": "way",
+  "id": 1509362660,
+  "center": {
+    "lat": 46.9772935,
+    "lon": 28.8546593
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1526563095,
+  "center": {
+    "lat": 46.9754176,
+    "lon": 28.8618217
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1526563099,
+  "center": {
+    "lat": 46.9755176,
+    "lon": 28.8643700
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1528323699,
+  "center": {
+    "lat": 46.9768450,
+    "lon": 28.8534485
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1529197917,
+  "center": {
+    "lat": 46.9759650,
+    "lon": 28.8505567
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1529887837,
+  "center": {
+    "lat": 46.9823946,
+    "lon": 28.8596827
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1530444206,
+  "center": {
+    "lat": 46.9746014,
+    "lon": 28.8607820
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1530444218,
+  "center": {
+    "lat": 46.9770858,
+    "lon": 28.8682809
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1530444219,
+  "center": {
+    "lat": 46.9771609,
+    "lon": 28.8683537
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "way",
+  "id": 1544015271,
+  "center": {
+    "lat": 47.0651213,
+    "lon": 28.7932488
+  },
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+}
+
+  ]
+}
