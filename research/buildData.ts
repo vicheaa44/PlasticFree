@@ -14,41 +14,12 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
 import { MERGE_DISTANCE_M, parseSites } from '../src/utils/routing/sites.ts'
+import { PAUSE_MS, sleep, tableBlock, type Point } from './osrm.ts'
 
 const DEPOT = { lat: 47.0105, lon: 28.8638 }
-const OSRM = 'https://router.project-osrm.org'
 const BLOCK = 50
-const PAUSE_MS = 1200
 
 const here = (path: string) => fileURLToPath(new URL(path, import.meta.url))
-const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms))
-
-interface Point {
-  lat: number
-  lon: number
-}
-
-async function tableBlock(points: Point[], sources: number[], destinations: number[]) {
-  // coordinates of this request: the sources first, then the destinations (at most 100 in all)
-  const used = [...sources, ...destinations]
-  const coordinates = used.map((i) => `${points[i].lon.toFixed(6)},${points[i].lat.toFixed(6)}`).join(';')
-  const sourceIds = sources.map((_, k) => k).join(';')
-  const destinationIds = destinations.map((_, k) => sources.length + k).join(';')
-  const url = `${OSRM}/table/v1/driving/${coordinates}?sources=${sourceIds}&destinations=${destinationIds}&annotations=duration,distance`
-  for (let attempt = 1; attempt <= 6; attempt++) {
-    try {
-      const response = await fetch(url, { headers: { 'User-Agent': 'research-benchmark-client/0.1' } })
-      if (response.ok) {
-        const json = (await response.json()) as { code: string; distances: (number | null)[][]; durations: (number | null)[][] }
-        if (json.code === 'Ok') return json
-      }
-    } catch {
-      // network hiccup: wait and try again
-    }
-    await sleep(3000 * attempt)
-  }
-  throw new Error('OSRM did not answer for a block')
-}
 
 async function main() {
   const raw = JSON.parse(await readFile(here('./data/overpass-raw.json'), 'utf8')) as { osm3s?: { timestamp_osm_base?: string } }

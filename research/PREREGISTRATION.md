@@ -86,3 +86,10 @@ Built on the same results: fuel, CO₂ and money saved per year by a collection 
 * Solvers are debugged with a different seed prefix (`dev|`) and few instances; those numbers are discarded and no registered setting is changed because of them.
 * The registered run is made once. If a bug is found afterwards, it is fixed and the run is repeated with the same settings, and the logbook says so.
 * Anything learned later is added as a dated amendment, never by editing this file.
+
+## Amendment 1 (2026-11-13, before any benchmark run)
+
+Two details the first version left open, fixed now **before any route was computed and before the registered run**:
+
+* The one-at-a-time sensitivity runs use **N = 100 points and 40 instances each**, except the recycling-only run (N = 50, 40 instances, drawn from the 118 recycling points). Each variation changes one assumption and keeps the other registered settings.
+* The edge depot (47.0500 N, 28.7600 E) has its own road distances to and from every site (`research/data/edge-depot.json`, from the same OSRM server); the rest of the matrix is unchanged.
