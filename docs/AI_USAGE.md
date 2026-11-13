@@ -37,12 +37,21 @@ The student's prompts, as typed (spelling kept; a GitHub e-mail address is left 
    >
    > nam creat inca niciun repo dai tu bataie
 
+4. > ok acum pentru vicor. Acestea sunt cerintele pentru proiectul lui "PLASTICFREE"
+
+   *(Typed by a classmate helping the student, followed by the supervisor's evaluation message of 2026-11-13 pasted in full: score 58% (6/10); a testable hypothesis and a benchmark of two or three algorithms over N ≥ 100 runs on one of two directions, A (camera scanner) or B (route optimisation); a systemic economic analysis; the MoldSEF abstract, annex and laboratory logbook; the team-role question; and the remark that the whole code had come from one prompt in one session, that the student should write the research code step by step, and that the hypothesis should be reviewed at the weekly standup before the benchmark code is written.)*
+
+5. > SPUNEMI CARE ESTE PROBLEMA SI SOLUTII MAI SCURT SI MAI USOR DE INTELES
+
+6. > da, fa B
+
 ## What the AI did with them
 
 | Prompt | Output |
 |---|---|
 | 1 | Read the student's two earlier projects (ClimaWatch and WasteLand) and mirrored their structure: Problem and Solution pages, interactive tools, an About page, English / Romanian / Russian, tests. Studied the reference site's visual language (palette `#000` / `#1b1b1b` / `#1e6ef3`, tight tracking, split "stack" panel, stat tiles, blue footer with a giant wordmark) without copying its code, images or its commercial font. Moved the navigation to a fixed left panel with a mobile drawer. Designed and wrote the five tools and the shared state, 51 tests, the translations and this documentation. Verified the statistics and every source link; looked up the OpenStreetMap tags and tested the Overpass servers. |
 | 2 and 3 | Set up a new, separate Git repository with the commit name and e-mail of the account the student named, instead of reusing the existing one. |
+| 4, 5 and 6 | Read the code and the supervisor's message and explained the problem and the two directions in plain words; **Option B (route optimisation)** was chosen with the classmate (Option A needs a trained model and 100+ real labelled photos that were not available). The assistant then wrote `research/PREREGISTRATION.md` (hypotheses, decision rule, data, design) and committed it before the benchmark; downloaded the real container sites of Chișinău from OpenStreetMap and real road distances from OSRM; wrote four solvers from scratch (greedy nearest-neighbour, Clarke–Wright, 2-opt local search, a genetic algorithm), the benchmark and the statistics; the economics model, the **Routes** tool and the **Research** page in three languages; the MoldSEF abstract and annex, the A0 poster, the pitch, the logbook and `docs/DEFENCE_NOTES.md`; and 83 new tests. **What it reported honestly:** all three hypotheses reach their targets, but a 1964 method (Clarke–Wright) beats the genetic algorithm; the saving shrinks when the depot is at the edge of the city; plastic amounts, truck, depot and fuel price are assumptions; the hypothesis was not reviewed by the supervisor before the benchmark. |
 
 ## Human oversight
 
@@ -50,12 +59,13 @@ The student's prompts, as typed (spelling kept; a GitHub e-mail address is left 
 - The code is run, not just generated. Automated tests (`npm test`), a TypeScript build (`npm run build`) and a linter (`npm run lint`) are run; every page was opened in a real browser on desktop and at phone width, and the map was tested against live OpenStreetMap servers. Problems found that way were fixed before release and are listed in the README (for example the map tiles that required an API key and the canvases that blanked with reduced motion).
 - Every statistic links to its source. The calculator lists its weights and formula in the interface, and the About page lists the limits.
 - Swap prices and per-item weights are estimates and are labelled as such; the ocean is described as a stylised model, not a measurement.
+- **For prompts 4–6 (the research part), a weakness the supervisor named applies:** the research code was written with the AI assistant in **one working session on 2026-11-13**, at a classmate's direction, not step by step by the student over weeks. What was done to make it checkable: the hypotheses were committed before the benchmark code ran; the code has 83 unit tests (solutions are valid, `split` matches brute force, local search never lengthens a plan); a debugging run with other seeds was used only to check the code runs and its numbers were discarded; every number in the documents comes from `research/results/benchmark.json` and tests fail if they drift apart; `docs/DEFENCE_NOTES.md` explains every algorithm in plain words. **Not done:** the supervisor has not reviewed the hypotheses; the student has not yet written any of the research code; the web sources were read through search results; five literature references were written from memory. The student must read the code, change and re-run it, log it in `docs/moldsef/logbook.md`, and be able to answer for every function.
 
 ## Reproducing the process
 
 ```bash
 npm install
-npm test        # 51 tests
+npm test        # 134 tests
 npm run lint
 npm run build
 npm run dev     # http://localhost:5173
