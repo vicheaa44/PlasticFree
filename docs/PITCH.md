@@ -49,6 +49,7 @@ Speaker: Victor Mamaliga. This is a script to learn from, not to read out: say i
 
 Write only what is true, before the defense. / Scrie doar ce este adevărat, înainte de susținere.
 
+- I opened, tried and analysed the sites of the other four authors (reported by the team on 28 November 2026). / Am deschis, am încercat și am analizat site-urile celorlalți patru autori.
 - __________
 - __________
 

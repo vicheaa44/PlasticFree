@@ -19,7 +19,7 @@
 | #9 2026-11-13 | Benchmark, 120 instances | One registered run | Verdicts as computed | H1–H3 supported; Clarke–Wright best | Economics | |
 | #10 2026-11-13 | Cost model and pages | Routes and Research pages | District and school cases | Sensor price not found; several inputs assumed | Documents | |
 | #11 2026-11-13 | Competition documents | Document and poster builders | Abstract, annex, pitch; QR codes decoded | A stray file and poster overflow fixed | New track guide | |
-| #12 2026-11-28 | Adapt to the new track guide | PDF builder | Template A headings; research plan, full paper, this table, Romanian pitch; reported costs and peer check | No new experiment was run; results unchanged | Supervisor review; author's checks | |
+| #12 2026-11-28 | Adapt to the new track guide | PDF builder | Template A headings; research plan, full paper, this table, Romanian pitch; reported costs and peer check | No new experiment was run; results unchanged; details of 5 references matched Crossref records | Supervisor review; author's checks | |
 
 **Informal peer check (not a formal test).** As reported by the team on 28 November 2026, the site was opened, tried and analysed by four other students of Liceul Teoretic „Orizont”, filiala Durlești, who are authors of the other projects in the group. The date, tasks, notes and measurements were not recorded, so no results are claimed.
 

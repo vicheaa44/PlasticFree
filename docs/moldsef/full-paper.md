@@ -130,14 +130,14 @@ Claude Code (Anthropic) wrote code, tests and document drafts, including the res
 ## References
 
 1. UNEP. Drowning in Plastics: Marine Litter and Plastic Waste Vital Graphics. 2021.
-2. Clarke G., Wright J.W. Scheduling of vehicles from a central depot to a number of delivery points. Operations Research 1964;12(4):568–581.
-3. Croes G.A. A method for solving traveling-salesman problems. Operations Research 1958;6(6):791–812.
-4. Prins C. A simple and effective evolutionary algorithm for the vehicle routing problem. Computers & Operations Research 2004;31(12):1985–2002.
+2. Clarke G., Wright J.W. Scheduling of vehicles from a central depot to a number of delivery points. Operations Research 1964;12(4):568–581. doi:10.1287/opre.12.4.568
+3. Croes G.A. A method for solving traveling-salesman problems. Operations Research 1958;6(6):791–812. doi:10.1287/opre.6.6.791
+4. Prins C. A simple and effective evolutionary algorithm for the vehicle routing problem. Computers & Operations Research 2004;31(12):1985–2002. doi:10.1016/S0305-0548(03)00158-8
 5. OpenStreetMap contributors. openstreetmap.org/copyright (ODbL), accessed 13 November 2026.
-6. Luxen D., Vetter C. Real-time routing with OpenStreetMap data. Proc. 19th ACM SIGSPATIAL GIS 2011:513–516.
-7. Efron B., Tibshirani R.J. An Introduction to the Bootstrap. Chapman & Hall; 1993.
+6. Luxen D., Vetter C. Real-time routing with OpenStreetMap data. Proc. 19th ACM SIGSPATIAL GIS 2011:513–516. doi:10.1145/2093973.2094062
+7. Efron B., Tibshirani R.J. An Introduction to the Bootstrap. Chapman & Hall; 1993. doi:10.1201/9780429246593 (record of the CRC edition, dated 1994)
 8. European Commission JRC. EU Green Best Practice: fuel consumption of waste-collection vehicles.
 9. UK DEFRA. Greenhouse gas conversion factors for company reporting.
 10. Sensoneo. Case studies on waste-collection route optimisation (vendor claims). sensoneo.com.
 
-References 2, 3, 4, 6 and 7 were written from memory of the literature and still have to be opened and checked.
+References 2, 3, 4, 6 and 7 were first written from memory. On 28 November 2026 their bibliographic details were checked against the Crossref records of the DOIs above; the full texts were not read in this check.
