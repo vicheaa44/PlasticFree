@@ -65,6 +65,10 @@ The student's prompts, as typed (spelling kept; a GitHub e-mail address is left 
 
 At the request of a classmate helping the student, Claude Code (model claude-sonnet-5-5) put the abstract into the Template A headings, wrote the research plan, full paper, Anexa 3 logbook table and the Romanian pitch, added a diagram and a cost table to the README, added the school to the poster, and recorded the costs, working hours and informal peer check as the team reported them. The supervisor's name, written "Jayush" before, was changed to "Jauysh" to match the supervisor's email address. The assistant then checked the details of the five references first written from memory (Clarke and Wright, Croes, Prins, Luxen and Vetter, Efron and Tibshirani) against their Crossref records; authors, titles, venues and, for the articles, pages matched. The full texts were not read. No experiment was run again. The student's own checks of these files are still to be done.
 
+## 28 November 2026: usability test kit
+
+At the request of a classmate helping the student, Claude Code (model claude-sonnet-5-5) prepared `docs/USABILITY_TEST.md` (not run) and mentioned it in the README, paper and logbook. The student has not yet checked it.
+
 ## Reproducing the process
 
 ```bash
