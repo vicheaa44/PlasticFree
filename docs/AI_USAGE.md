@@ -61,6 +61,10 @@ The student's prompts, as typed (spelling kept; a GitHub e-mail address is left 
 - Swap prices and per-item weights are estimates and are labelled as such; the ocean is described as a stylised model, not a measurement.
 - **For prompts 4–6 (the research part), a weakness the supervisor named applies:** the research code was written with the AI assistant in **one working session on 2026-11-13**, at a classmate's direction, not step by step by the student over weeks. What was done to make it checkable: the hypotheses were committed before the benchmark code ran; the code has 83 unit tests (solutions are valid, `split` matches brute force, local search never lengthens a plan); a debugging run with other seeds was used only to check the code runs and its numbers were discarded; every number in the documents comes from `research/results/benchmark.json` and tests fail if they drift apart; `docs/DEFENCE_NOTES.md` explains every algorithm in plain words. **Not done:** the supervisor has not reviewed the hypotheses; the student has not yet written any of the research code; the web sources were read through search results; five literature references were written from memory. The student must read the code, change and re-run it, log it in `docs/moldsef/logbook.md`, and be able to answer for every function.
 
+## 28 November 2026: new track guide
+
+At the request of a classmate helping the student, Claude Code (model claude-sonnet-5-5) put the abstract into the Template A headings, wrote the research plan, full paper, Anexa 3 logbook table and the Romanian pitch, added a diagram and a cost table to the README, added the school to the poster, and recorded the costs, working hours and informal peer check as the team reported them. The supervisor's name, written "Jayush" before, was changed to "Jauysh" to match the supervisor's email address. No experiment was run again. The student's own checks of these files are still to be done.
+
 ## Reproducing the process
 
 ```bash

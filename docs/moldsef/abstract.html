@@ -6,13 +6,15 @@
 <style>
   @page { size: A4; margin: 2cm; }
   html, body { margin: 0; padding: 0; }
-  body { font-family: "Times New Roman", Times, serif; font-size: 12pt; line-height: 1.15; color: #000; text-align: justify; }
+  body { font-family: "Times New Roman", Times, serif; font-size: 12pt; line-height: 1.07; color: #000; text-align: justify; }
   h1, h2, p, table, ol { font-size: 12pt; margin: 0; }
   h1 { text-align: center; font-weight: bold; margin-bottom: 2pt; }
-  h2 { font-weight: bold; margin-top: 6pt; }
+  h2 { font-weight: bold; margin-top: 3pt; break-after: avoid; }
+  .head { text-align: left; margin-bottom: 3pt; }
+  ul { padding-left: 1.6em; margin: 0; }
   .byline { text-align: center; margin-bottom: 3pt; }
   p { margin-bottom: 3pt; }
-  table { border-collapse: collapse; width: 100%; margin: 3pt 0; text-align: center; }
+  table { break-inside: avoid; border-collapse: collapse; width: 100%; margin: 3pt 0; text-align: center; }
   th, td { border: 0.5pt solid #000; padding: 0 3pt; font-weight: normal; }
   th { font-weight: bold; }
   td.l, th.l { text-align: left; }
@@ -23,16 +25,22 @@
 </head>
 <body>
 
-<h1>PlasticFree: shorter routes for collecting plastic in Chișinău. A pre-registered benchmark of four routing methods and a cost model</h1>
-<p class="byline">Victor Mamaliga (Grade 12) · Supervisor: Azamat Jayush · Software Development / Environment</p>
+<p class="head"><b>THEMATIC CATEGORY:</b> III. Information Technology<br>
+<b>PROJECT TITLE:</b> PlasticFree: Shorter Routes for Collecting Plastic in Chișinău, a Pre-registered Benchmark of Four Routing Methods and a Cost Model<br>
+<b>AUTHORS:</b> Victor MAMALIGA (supervisor: Azamat JAUYSH)<br>
+<b>GRADE:</b> Grade 12<br>
+<b>INSTITUTION:</b> Liceul Teoretic „Orizont”, filiala Durlești</p>
 
 <h2>1. Aim and hypotheses</h2>
-<p>Only about 9% of all plastic ever made has been recycled [1]. Recycling points need a truck to empty them, and the order in which the truck visits them decides the kilometres, the fuel and the CO<sub>2</sub>. PlasticFree maps these points; we asked whether smarter route planning shortens the collection compared with the rule most people would use, always driving to the nearest point next. The problem is a Capacitated Vehicle Routing Problem: one depot, N containers with plastic to collect, trucks of limited capacity, and the aim of the smallest total distance. The hypotheses, targets and decision rule were written on 2026-11-13, before any route was computed (repository file <i>research/PREREGISTRATION.md</i>, SHA-256 db9a1d3d5333… recorded in the results). The targets (10%, 15%, 2%) were chosen from the general literature on routing heuristics [2–4] and not adjusted afterwards; the supervisor has not yet reviewed them. <b>H1:</b> local search (greedy start, then 2-opt and relocate moves) shortens the total distance by at least 10% compared with the greedy nearest-neighbour rule. <b>H2:</b> a genetic algorithm shortens it by at least 15%. <b>H3:</b> the genetic algorithm shortens it by at least 2% compared with local search. A hypothesis is supported only if the estimate reaches the target and the 95% interval excludes zero.</p>
+<p>Only about 9% of all plastic ever made has been recycled [1]. Recycling points need a truck to empty them, and the order in which the truck visits them decides the kilometres, the fuel and the CO<sub>2</sub>. PlasticFree maps these points; we asked whether smarter route planning shortens the collection compared with the rule most people would use, always driving to the nearest point next. The problem is a Capacitated Vehicle Routing Problem: one depot, N containers with plastic to collect, trucks of limited capacity, and the aim of the smallest total distance. The hypotheses, targets and decision rule were written on 2026-11-13, before any route was computed (repository file <i>research/PREREGISTRATION.md</i>, SHA-256 db9a1d3d5333… recorded in the results). The targets (10%, 15%, 2%) were chosen from the general literature on routing heuristics [2, 3] and not adjusted afterwards; the supervisor has not yet reviewed them. <b>H1:</b> local search (greedy start, then 2-opt and relocate moves) shortens the total distance by at least 10% compared with the greedy nearest-neighbour rule. <b>H2:</b> a genetic algorithm shortens it by at least 15%. <b>H3:</b> the genetic algorithm shortens it by at least 2% compared with local search. A hypothesis is supported only if the estimate reaches the target and the 95% interval excludes zero.</p>
 
-<h2>2. Methodology</h2>
-<p><b>Data.</b> 396 real container sites of Chișinău (118 recycling points and 278 waste-disposal sites within 12 km of the centre, merged within 30 m) from OpenStreetMap [5], and real driving distances and times between all of them from the OSRM routing engine [6]. One-way streets make the matrix asymmetric (19% of pairs differ by more than 10% between the two directions), so the methods optimise on the mean of both directions and the reported distance is the real driven distance. <b>Assumptions.</b> Nobody has published how full the containers are: plastic per container is drawn uniformly from 20–120 kg, a truck carries 800 kg, the depot is the city centre. <b>Methods</b>, all written from scratch: greedy nearest-neighbour (NN, baseline); Clarke–Wright savings (CW, a classical reference [2]); local search (LS: NN start, then 2-opt [3], relocate and swap moves); a genetic algorithm (GA: giant-tour chromosomes cut into trucks by optimal splitting [4], order crossover, swap and inversion mutation, population 100 seeded with the NN order, 1,000 generations, not tuned on any instance). <b>Design.</b> 120 instances: 40 each of 50, 100, 150 containers, every method on the same instance; paired bootstrap with 2,000 resamples [7]; seeded generator, one registered run. <b>Limits.</b> The plastic amounts, truck, depot and fuel use are assumptions; only the order of visits is optimised.</p>
+<h2>2. Topicality and economic applicability</h2>
+<p><b>District return</b> (from the benchmark of section 4). Consider a district of 100 containers collected 3 times a week, with the model truck (70 L per 100 km (published values, EU JRC), 2.66 kg CO<sub>2</sub> per litre of diesel [4], diesel 25 MDL per litre, a crew costing 120 MDL an hour; €1 = 20.1 MDL). Clarke–Wright instead of greedy saves 62.7 km per round, which is 9,786 km, 6,850 L of diesel, 18.2 t of CO<sub>2</sub> and about 198,308 MDL (9,866 €) a year; the genetic algorithm saves 177,611 MDL. The software costs nothing to deploy: it runs in the browser on open data. <b>Compared with sensors.</b> Commercial smart-waste platforms put a sensor in every container and also skip containers that are not full; vendors claim savings of 30–63% of collection cost (Sensoneo case studies), but these are marketing figures and no price could be found. The route plan alone saves about 99 € per container per year; against a placeholder sensor price of 350 € (not a quote) that is a payback of 3.5 years from route order alone. <b>School.</b> With PlasticFree's own swap figures, 300 of 1,000 students (an assumed 30% adoption of the bottle, bag and cup swaps) keep 2,326 kg of plastic out of the bin each year; disposal saving at an assumed 40 € per tonne is only 93 €, so the value lies in recycling and in what students spend, not in waste fees. <b>Unverified or assumed:</b> diesel price (press reports of ANRE caps gave 20–29 lei in 2026), crew cost, fuel use (published values 55–80 L/100 km), the CO<sub>2</sub> factor (read through a data aggregator), sensor price, adoption.</p>
 
-<h2>3. Quantitative benchmark results</h2>
+<h2>3. Methodology</h2>
+<p><b>Data.</b> 396 real container sites of Chișinău (118 recycling points and 278 waste-disposal sites within 12 km of the centre, merged within 30 m) from OpenStreetMap [5], and real driving distances and times between all of them from the OSRM routing engine [6]. One-way streets make the matrix asymmetric (19% of pairs differ by more than 10% between the two directions), so the methods optimise on the mean of both directions and the reported distance is the real driven distance. <b>Assumptions.</b> Nobody has published how full the containers are: plastic per container is drawn uniformly from 20–120 kg, a truck carries 800 kg, the depot is the city centre. <b>Methods</b>, all written from scratch: greedy nearest-neighbour (NN, baseline); Clarke–Wright savings (CW, a classical reference [2]); local search (LS: NN start, then 2-opt, relocate and swap moves); a genetic algorithm (GA: giant-tour chromosomes cut into trucks by optimal splitting [3], order crossover, swap and inversion mutation, population 100 seeded with the NN order, 1,000 generations, not tuned on any instance). <b>Design.</b> 120 instances: 40 each of 50, 100, 150 containers, every method on the same instance; paired bootstrap with 2,000 resamples; seeded generator, one registered run. <b>Limits.</b> The plastic amounts, truck, depot and fuel use are assumptions; only the order of visits is optimised.</p>
+
+<h2>4. Experimental data and benchmarks</h2>
 <table>
 <caption>Table 1. Mean per collection day over the three sizes (N = 120 instances)</caption>
 <tr><th class="l">Method</th><th>km</th><th>Trips</th><th>Hours</th><th>Fuel, L</th><th>CO<sub>2</sub>, kg</th><th>ms</th></tr>
@@ -43,26 +51,23 @@
 </table>
 <p><b>All three hypotheses are supported.</b> H1: local search shortens the routes by 12.7% against greedy (95% interval 11.8% to 13.6%, target 10%). H2: the genetic algorithm by 18.5% (17.6% to 19.4%, target 15%). H3: the genetic algorithm beats local search by 6.6% (5.7% to 7.5%, target 2%); all three hold in all three sizes. <b>But the genetic algorithm is not the best method.</b> The classical Clarke–Wright savings method shortens the routes by 21.5% against greedy (20.5% to 22.3%), its routes are 3.7% shorter than the genetic algorithm's and 10.1% shorter than local search's, and it needs 1.7 ms instead of about 1.0 s; the genetic algorithm is better only for the smallest size (150.4 against 150.8 km). <b>Sensitivity</b> (one assumption changed at a time): the saving of the genetic algorithm against greedy is 19.2% with 500 kg trucks, 17.7% with 1,200 kg trucks, 19.2% with light and 18.7% with heavy containers, 25.6% on the recycling points only, and only 11.6% (CW: 12.2%) when the depot is at the edge of the city, because the long trips to and from the depot cannot be shortened by reordering.</p>
 
-<h2>4. Economic and social applicability</h2>
-<p><b>District return.</b> Consider a district of 100 containers collected 3 times a week, with the model truck (70 L per 100 km [8], 2.66 kg CO<sub>2</sub> per litre of diesel [9], diesel 25 MDL per litre, a crew costing 120 MDL an hour; €1 = 20.1 MDL). Clarke–Wright instead of greedy saves 62.7 km per round, which is 9,786 km, 6,850 L of diesel, 18.2 t of CO<sub>2</sub> and about 198,308 MDL (9,866 €) a year; the genetic algorithm saves 177,611 MDL. The software costs nothing to deploy: it runs in the browser on open data. <b>Compared with sensors.</b> Commercial smart-waste platforms put a sensor in every container and also skip containers that are not full; vendors claim savings of 30–63% of collection cost [10], but these are marketing figures and no price could be found. The route plan alone saves about 99 € per container per year; against a placeholder sensor price of 350 € (not a quote) that is a payback of 3.5 years from route order alone. <b>School.</b> With PlasticFree's own swap figures, 300 of 1,000 students (an assumed 30% adoption of the bottle, bag and cup swaps) keep 2,326 kg of plastic out of the bin each year; disposal saving at an assumed 40 € per tonne is only 93 €, so the value lies in recycling and in what students spend, not in waste fees. <b>Unverified or assumed:</b> diesel price (press reports of ANRE caps gave 20–29 lei in 2026), crew cost, fuel use (published values 55–80 L/100 km), the CO<sub>2</sub> factor (read through a data aggregator), sensor price, adoption.</p>
-
 <h2>5. Conclusions</h2>
-<p>On real container sites and road distances of Chișinău, all three pre-registered claims hold: local search shortens the collection routes by about an eighth against the greedy rule, and a genetic algorithm by about a fifth. A classical savings heuristic from 1964 does better than both in milliseconds, so the useful advice for a municipality is the simple one. The saving is smaller when the depot is far from the containers. The missing data are the real fill levels, fleet and depot: a pilot with the collection company would replace the assumptions, and the benchmark would be re-run as a dated amendment.</p>
+<ul>
+<li>On real container sites and road distances of Chișinău, all three pre-registered claims hold: local search shortens the collection routes by about an eighth against the greedy rule, and a genetic algorithm by about a fifth.</li>
+<li>A classical savings heuristic from 1964 does better than both in milliseconds, so the useful advice for a municipality is the simple one. The saving is smaller when the depot is far from the containers.</li>
+<li>The real fill levels, fleet and depot are missing: a pilot with the collection company would replace the assumptions, and the benchmark would be re-run as a dated amendment.</li>
+</ul>
 
-<h2>References</h2>
+<h2>6. Bibliography</h2>
 <ol>
 <li>UNEP. Drowning in Plastics: Marine Litter and Plastic Waste Vital Graphics. United Nations Environment Programme; 2021.</li>
 <li>Clarke G., Wright J.W. Scheduling of vehicles from a central depot to a number of delivery points. Operations Research 1964;12(4):568–581.</li>
-<li>Croes G.A. A method for solving traveling-salesman problems. Operations Research 1958;6(6):791–812.</li>
 <li>Prins C. A simple and effective evolutionary algorithm for the vehicle routing problem. Computers &amp; Operations Research 2004;31(12):1985–2002.</li>
+<li>UK DEFRA. Greenhouse gas conversion factors for company reporting, mineral diesel (about 2.66 kg CO<sub>2</sub>e per litre).</li>
 <li>OpenStreetMap contributors. Planet data, accessed through the Overpass API on 2026-11-13. openstreetmap.org/copyright (ODbL).</li>
 <li>Luxen D., Vetter C. Real-time routing with OpenStreetMap data. Proc. 19th ACM SIGSPATIAL GIS 2011:513–516 (OSRM, public demo server).</li>
-<li>Efron B., Tibshirani R.J. An Introduction to the Bootstrap. Chapman &amp; Hall; 1993.</li>
-<li>European Commission JRC. EU Green Best Practice: fuel consumption of waste-collection vehicles (57–141 L per 100 km for a 26-tonne collection truck).</li>
-<li>UK DEFRA. Greenhouse gas conversion factors for company reporting, mineral diesel (about 2.66 kg CO<sub>2</sub>e per litre).</li>
-<li>Sensoneo. Case studies on waste-collection route optimisation (vendor claims). sensoneo.com.</li>
 </ol>
-<p><b>Availability.</b> Code, data, pre-registration, results and logbook: <i>research/</i>, <i>docs/moldsef/</i> in the repository.</p>
+<p><b>Availability.</b> Code, data, pre-registration, results, full bibliography and logbook: <i>research/</i>, <i>docs/moldsef/</i> in the repository.</p>
 
 </body>
 </html>

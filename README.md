@@ -99,7 +99,7 @@ Available in **English, Romanian and Russian**.
 | Role | Name |
 |---|---|
 | Student developer | Victor Mamaliga (GitHub: vicheaa44) |
-| Supervisor | Azamat Jayush |
+| Supervisor | Azamat Jauysh |
 
 Team size: 1 student (solo entry), within the category's 1–2 student limit.
 
@@ -137,6 +137,18 @@ This timeline follows the project's Git history.
 ---
 
 ## 4. Architecture
+
+```mermaid
+flowchart LR
+  V[Visitor] --> UI[React pages: five tools, Routes and Research]
+  UI --> CTX[PlasticProvider, saved in localStorage]
+  UI --> ROUTE[utils/routing: four route solvers]
+  OSM[(OpenStreetMap and OSRM data)] --> ROUTE
+  ROUTE --> BM[research/benchmark.ts]
+  BM --> JSON[(benchmark.json)]
+  JSON --> UI
+  JSON --> DOCS[Abstract, annex, poster]
+```
 
 ```
 Browser (React, no server of ours)
@@ -356,6 +368,25 @@ The PDFs are the HTML files printed with headless Chrome (`chrome --headless --n
 | Pre-registration | [research/PREREGISTRATION.md](research/PREREGISTRATION.md) |
 
 The layout of the abstract and the logbook was **not** checked against the official MoldSEF Templates A and B (not available when they were written); the student should compare them.
+
+### 8.10 Competition documents (new track guide, 28 November 2026)
+
+- [Research plan](docs/moldsef/PlasticFree_Research_Plan.pdf) · [Research paper](docs/moldsef/PlasticFree_Research_Paper.pdf) · [Logbook (Anexa 3)](docs/moldsef/PlasticFree_Logbook.pdf)
+- The abstract now uses the Template A headings of the track guide; the pitch is in English and Romanian.
+- `node docs/moldsef/build.mjs` rebuilds the plan, paper and logbook PDFs.
+
+**Cost to build the prototype**
+
+| Item | Cost |
+|---|---|
+| AI assistant: Claude Pro, paid by the author (as reported) | US$24 |
+| Hosting (Vercel) and code storage (GitHub): nothing paid | US$0 |
+| Software libraries and map data | no fee paid |
+| Working hours (not priced) | About 13 hours (estimate) |
+
+The working hours are an estimate reported on 28 November 2026; they were not timed.
+
+**Informal peer check (not a formal test).** As reported by the team on 28 November 2026, the site was opened, tried and analysed by four other students of the same school who are authors of the other projects. No tasks, notes or measurements were recorded, so no results are claimed.
 
 ---
 

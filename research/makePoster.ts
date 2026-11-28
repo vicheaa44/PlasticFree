@@ -69,7 +69,7 @@ const html = `<!doctype html>
 <body>
 <header>
   <h1>Which route collects the plastic with the fewest kilometres?</h1>
-  <p>PlasticFree · Victor Mamaliga (Grade 12) · Supervisor: Azamat Jayush · Software Development / Environment</p>
+  <p>PlasticFree · Victor Mamaliga (Grade 12) · Liceul Teoretic „Orizont”, filiala Durlești · Supervisor: Azamat Jauysh · III. Information Technology</p>
 </header>
 
 <div class="band">

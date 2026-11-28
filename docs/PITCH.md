@@ -31,6 +31,27 @@ Speaker: Victor Mamaliga. This is a script to learn from, not to read out: say i
 5. Page *Research*: the three verdicts, the benchmark table and the money sliders.
 6. Fallback if the site is slow: screenshots of steps 2–3.
 
+## Varianta în română (aproximativ 3 minute)
+
+**0:00 · Problema.** „Doar circa 9% din tot plasticul produs vreodată a fost reciclat. Iar reciclarea începe cu un camion care golește containerele din tot orașul. Ordinea în care le vizitează decide câți kilometri parcurge, câtă motorină arde și cât CO₂ emite.”
+
+**0:25 · Unealta.** „PlasticFree a început ca un calculator, înlocuiri de produse, un ocean și o hartă. Harta a devenit un planificator de trasee pentru Chișinău, cu containere reale din OpenStreetMap și distanțe rutiere reale. Alegi numărul de containere și mărimea camionului, iar patru metode planifică ziua.”
+
+**0:55 · Întrebarea.** „Planificarea mai deșteaptă bate regula simplă «mergi mereu la cel mai apropiat container»? Trei ipoteze au fost scrise înainte de a calcula vreun traseu: căutarea locală cu cel puțin 10% mai scurtă, algoritmul genetic cu cel puțin 15% și algoritmul genetic cu cel puțin 2% mai bun decât căutarea locală. Apoi 120 de zile simulate, cu 50, 100 și 150 de containere.”
+
+**1:30 · Rezultatul.** „Toate cele trei ipoteze sunt confirmate: 12,7%, 18,5% și 6,6%. Dar există o surpriză: o metodă din 1964, Clarke–Wright, e cu 21,5% mai scurtă decât regula simplă, cu 3,7% mai scurtă decât algoritmul genetic și are nevoie de circa 2 milisecunde în loc de o secundă. Sfatul sincer pentru un oraș este metoda simplă. Dacă depoul e la marginea orașului, economia scade la circa 12%.”
+
+**2:25 · Banii.** „Pentru un sector cu 100 de containere golite de trei ori pe săptămână, planul mai bun economisește circa 9.800 de kilometri, 18 tone de CO₂ și circa 198.000 de lei pe an, fără echipamente. Un senzor în fiecare container este un produs diferit. Nu am găsit prețuri reale, așa că pagina permite introducerea unuia.”
+
+**2:50 · Limite și IA.** „Cantitatea de plastic, camionul și prețul motorinei sunt presupuneri: nimeni nu a publicat cât de pline sunt containerele. Pasul următor e un pilot cu firma de colectare. Claude Code a ajutat la scrierea codului; fiecare prompt este în AI_USAGE.md.”
+
+## What did you do yourself? / Ce ai făcut tu?
+
+Write only what is true, before the defense. / Scrie doar ce este adevărat, înainte de susținere.
+
+- __________
+- __________
+
 ## Questions and short answers (7 minutes)
 
 Before you use any answer, read the code or the page it points to, so that it is true for you. More answers: `docs/DEFENCE_NOTES.md`, section 5.

@@ -1,6 +1,6 @@
 # Laboratory logbook (Jurnalul de Evidență) — PlasticFree
 
-**Student:** Victor Mamaliga (Grade 12) · **Supervisor:** Azamat Jayush · **Project:** PlasticFree, collection route planner and cost model
+**Student:** Victor Mamaliga (Grade 12) · **Supervisor:** Azamat Jauysh · **Project:** PlasticFree, collection route planner and cost model
 
 > **How this file was made.** Entries 1–5 were reconstructed on 2026-11-13 from the project's Git history (every hash below is a real commit; dates are the commit dates). Entries 6–11 record work done on 2026-11-13 with the AI coding assistant Claude Code (model Claude Sonnet 5.5), at the direction of a classmate helping the student. The columns *Student check* are **left empty on purpose**: the student fills them in after personally re-running and reading the item. The student should also check this layout against the official MoldSEF Template B, which was not available when this file was written. **This is not a weekly logbook of work spread over weeks:** all of entries 6–11 happened in one day, and the supervisor asked for experiments to be logged as they happen; the next entries (section C) should be written by the student on the day they are done.
 
